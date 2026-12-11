@@ -314,7 +314,7 @@ def expand(catalog):
                     "keyword": f"{tcfg['keyword']} {SIZE_KEYWORD[size]}",
                     "must": line.get("must", []) + tcfg.get("must", []),
                     "must_any": tcfg.get("must_any") or line.get("must_any") or [],
-                    "ng": common_ng + line.get("ng", []) + tcfg.get("ng", []),
+                    "ng": [w for w in common_ng if w not in line.get("allow", [])] + line.get("ng", []) + tcfg.get("ng", []),   # allow：共通の除外ワードのうち、このラインでは使うもの
                     "type_words": tcfg.get("type_words") or [typ],
                     "other_type_words": ["パンツ"] if typ == "テープ" else ["テープ"],
                 }
