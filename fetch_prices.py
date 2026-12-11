@@ -254,8 +254,8 @@ def amazon_items(keyword, cfg):
 NOT_LETTER_BEFORE = r"(?<![A-Za-z])"
 NOT_LETTER_AFTER = r"(?![A-Za-z])"
 SIZE_PATTERNS = {
-    "ビッグより大きい": r"ビッグより大き|BIGより大き|ビッグよりおおき|ビッグ大|BIG大|XXL",
-    "ビッグ": r"ビッグ(?!より)|BIG(?!より)|" + NOT_LETTER_BEFORE + "XL" + NOT_LETTER_AFTER,
+    "ビッグより大きい": r"ビッグ(?:サイズ)?より大き|BIGより大き|ビッグよりおおき|ビッグ大|BIG大|XXL|ビッグ(?:サイズ)?以上|BIG以上",   # オヤスミマンは「ビッグ以上」
+    "ビッグ": r"ビッグ(?!(?:サイズ)?より|(?:サイズ)?以上)|BIG(?!より|以上)|" + NOT_LETTER_BEFORE + "XL" + NOT_LETTER_AFTER,
     "L": NOT_LETTER_BEFORE + "L" + NOT_LETTER_AFTER,
     "M": NOT_LETTER_BEFORE + "M" + NOT_LETTER_AFTER,
     "S": NOT_LETTER_BEFORE + "S" + NOT_LETTER_AFTER,
@@ -279,6 +279,7 @@ def parse_sheets(name):
     """商品名から合計枚数を読む。「232枚(58枚×4)」「58枚×4パック」「64枚 3個セット」など"""
     t = nfkc(name)
     t = re.sub(r"(\d{1,4})\s*(?:マイ|P)(?![A-Za-z])", r"\1枚", t)   # 「38マイ」「26P」
+    t = re.sub(r"(\d{1,4})\s*\+\s*(\d{1,3})\s*枚", lambda m: f"{int(m[1]) + int(m[2])}枚", t)   # 「30+4枚」（増量）
     vals = [int(x) for x in re.findall(r"(\d{1,4})\s*枚", t)]
     vals = [v for v in vals if 2 <= v <= 1500]
     if not vals:
