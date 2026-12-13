@@ -252,10 +252,11 @@ footer{font-size:12px;color:var(--muted);display:flex;flex-direction:column;gap:
 </div>
 
 <script>
-const TYPES = ["テープ","パンツ"];
+const TYPES = ["テープ","パンツ","夜用パンツ"];
 const SIZES = {
   "テープ": ["新生児","S","M","L"],
   "パンツ": ["M","L","ビッグ","ビッグより大きい"],
+  "夜用パンツ": ["L","ビッグ","ビッグより大きい"],
 };
 const SIZE_INFO = {   // 体重の目安と1日の使用枚数の目安
   "新生児":{kg:"〜5kg",day:12}, "S":{kg:"4〜8kg",day:10}, "M":{kg:"6〜12kg",day:8},
@@ -265,15 +266,19 @@ let DATA = null, type = "テープ", size = "M", brand = "パンパース";
 const BRANDS = ["パンパース","メリーズ","ムーニー","グーン","マミーポコ"];
 const brandOf = p => p.brand.startsWith("ムーニー") ? "ムーニー" : p.brand;
 const brandOk = p => brandOf(p) === brand;
+// 夜用パンツ（オヤスミマン・マミーポコ夜用）はデータ上は「パンツ」なので、名前で見分けて別の選択肢にする
+const isNight = p => /夜用|オヤスミマン/.test(p.name || "");
+const typeOf = p => p.type === "パンツ" && isNight(p) ? "夜用パンツ" : p.type;
+const sizeFallback = () => SIZES[type].includes("M") ? "M" : SIZES[type][0];
 try{ brand = localStorage.getItem("omutsu-brand") || brand }catch(e){}
 try{ type = localStorage.getItem("omutsu-type") || type; size = localStorage.getItem("omutsu-size") || size }catch(e){}
 if (!TYPES.includes(type)) type = "テープ";
-if (!SIZES[type].includes(size)) size = "M";
+if (!SIZES[type].includes(size)) size = sizeFallback();
 
 const yen = n => Math.round(n).toLocaleString("ja-JP");
 const per = n => n.toFixed(1);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const perDay = () => SIZE_INFO[size].day;
+const perDay = () => type === "夜用パンツ" ? 1 : SIZE_INFO[size].day;   // 夜用は1日1枚
 const monthCost = p => p * perDay() * 30;
 const label = p => p.name.includes(p.brand) ? p.name : `${p.brand} ${p.name}`;
 const save = (k,v) => { try{ localStorage.setItem(k,v) }catch(e){} };
@@ -300,7 +305,7 @@ function badges(o){
 function currentRows(){
   if (!DATA) return [];
   return DATA.products
-    .filter(p => p.offers && p.offers.length && p.type===type && p.size===size && brandOk(p))
+    .filter(p => p.offers && p.offers.length && typeOf(p)===type && p.size===size && brandOk(p))
     .sort((a,b) => a.offers[0].per_sheet - b.offers[0].per_sheet);
 }
 
@@ -312,7 +317,7 @@ function fmtDate(iso){
 function currentDeals(){
   const now = Date.now();
   return (DATA?.deals || [])
-    .filter(d => d.type===type && d.size===size && brandOk(d) && (!d.until || new Date(d.until) > now))
+    .filter(d => typeOf(d)===type && d.size===size && brandOk(d) && (!d.until || new Date(d.until) > now))
     .sort((a,b) => a.per_sheet - b.per_sheet);
 }
 
@@ -360,7 +365,7 @@ function renderDeals(){
         <div class="rank" aria-hidden="true">🎟️</div>
         <div class="thumb" style="display:grid;place-items:center;font-size:12px;color:var(--muted)">${esc(d.size)}</div>
         <div class="info">
-          <div class="brand">${esc(d.maker)}・${esc(d.type)} ${esc(d.size)}（${esc(d.label)}）</div>
+          <div class="brand">${esc(d.maker)}・${esc(typeOf(d))} ${esc(d.size)}（${esc(d.label)}）</div>
           <div class="name">${esc(label(d))}</div>
           <div class="badges">${d.coupon ? `<span class="badge coupon">${yen(d.coupon)}円OFFクーポン</span>` : ""}${d.point_note ? `<span class="badge">ポイントバックあり・実質${per(d.per_sheet_after_points)}円</span>` : ""}</div>
         </div>
@@ -383,10 +388,10 @@ function renderDeals(){
 function render(){
   chipRow("types", TYPES, type, v=>esc(v), v=>{
     type=v; save("omutsu-type",v);
-    if (!SIZES[type].includes(size)) { size = "M"; save("omutsu-size",size); }
+    if (!SIZES[type].includes(size)) { size = sizeFallback(); save("omutsu-size",size); }
     render();
   });
-  const have = new Set((DATA?.products || []).filter(p => p.type===type && p.offers && p.offers.length).map(brandOf));
+  const have = new Set((DATA?.products || []).filter(p => typeOf(p)===type && p.offers && p.offers.length).map(brandOf));
   const brands = BRANDS.filter(b => !DATA || have.has(b));
   if (!brands.includes(brand)) brand = brands[0] || "パンパース";
   chipRow("brands", brands, brand, v=>esc(v), v=>{ brand=v; save("omutsu-brand",v); render(); });
@@ -397,9 +402,9 @@ function render(){
   const list = document.getElementById("list"); list.innerHTML = "";
   if (!DATA) { calc(); return; }
   const now = Date.now();
-  const dealRows = (DATA.deals || []).filter(d => d.type===type && d.size===size && (!d.until || new Date(d.until) > now))
+  const dealRows = (DATA.deals || []).filter(d => typeOf(d)===type && d.size===size && (!d.until || new Date(d.until) > now))
     .map(d => ({...d, total:d.pay, deal:true}));
-  const inScope = p => p.type===type && p.size===size;
+  const inScope = p => typeOf(p)===type && p.size===size;
   const rowsOf = p => [...(p.offers||[]), ...dealRows.filter(d => d.ref===p.id)].sort((a,b)=>a.per_sheet-b.per_sheet);
   const prods = DATA.products.filter(p => inScope(p) && brandOk(p)).map(p => ({p, rows: rowsOf(p)}))
     .filter(x => x.rows.length).sort((a,b) => a.rows[0].per_sheet - b.rows[0].per_sheet);
@@ -420,7 +425,7 @@ function render(){
     return `<section class="prod">
       <div class="phead">
         ${img ? `<img class="thumb" src="${esc(img)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">` : `<div class="thumb"></div>`}
-        <div class="info"><div class="brand">${esc(p.maker)}・${esc(p.type)} ${esc(p.size)}</div><div class="name">${esc(label(p))}</div></div>
+        <div class="info"><div class="brand">${esc(p.maker)}・${esc(typeOf(p))} ${esc(p.size)}</div><div class="name">${esc(label(p))}</div></div>
         <div class="price"><div class="unit">${per(o.per_sheet)}<small>円/枚〜</small></div><div class="month">1ヶ月 約¥${yen(monthCost(o.per_sheet))}</div></div>
       </div>
       <ol class="shops">${top.map(shopRow).join("")}</ol>
