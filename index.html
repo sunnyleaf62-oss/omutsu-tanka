@@ -256,7 +256,7 @@ const TYPES = ["テープ","パンツ","夜用パンツ"];
 const SIZES = {
   "テープ": ["新生児","S","M","L"],
   "パンツ": ["M","L","ビッグ","ビッグより大きい"],
-  "夜用パンツ": ["L","ビッグ","ビッグより大きい"],
+  "夜用パンツ": ["M","L","ビッグ","ビッグより大きい"],
 };
 const SIZE_INFO = {   // 体重の目安と1日の使用枚数の目安
   "新生児":{kg:"〜5kg",day:12}, "S":{kg:"4〜8kg",day:10}, "M":{kg:"6〜12kg",day:8},
@@ -267,7 +267,7 @@ const BRANDS = ["パンパース","メリーズ","ムーニー","グーン","マ
 const brandOf = p => p.brand.startsWith("ムーニー") ? "ムーニー" : p.brand;
 const brandOk = p => brandOf(p) === brand;
 // 夜用パンツ（オヤスミマン・マミーポコ夜用）はデータ上は「パンツ」なので、名前で見分けて別の選択肢にする
-const isNight = p => /夜用|オヤスミマン/.test(p.name || "");
+const isNight = p => /夜用|オヤスミマン|おやすみパンツ/.test(p.name || "");
 const typeOf = p => p.type === "パンツ" && isNight(p) ? "夜用パンツ" : p.type;
 const sizeFallback = () => SIZES[type].includes("M") ? "M" : SIZES[type][0];
 try{ brand = localStorage.getItem("omutsu-brand") || brand }catch(e){}
