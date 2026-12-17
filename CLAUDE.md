@@ -8,7 +8,7 @@
 - 公開URL：https://sunnyleaf62-oss.github.io/omutsu-tanka/
 - 姉妹サイト：ミルク単価くらべ https://sunnyleaf62-oss.github.io/milk-tanka/ ／ mama-note https://sunnyleaf62-oss.github.io/mama-note/
 - 公開：GitHub Pages（main ブランチの / を公開）
-- 価格の更新：GitHub Actions「update.yml」。毎朝6:13（日本時間）と、products.json・fetch_prices.py を変えたときに自動で動く
+- 価格の更新：GitHub Actions「update.yml」。1日3回（日本時間 0:43・6:13・12:23。GitHubの予約は数時間遅れることがあるため回数を増やした）と、products.json・fetch_prices.py を変えたときに自動で動く
 - お得情報：deals.json を変えると「deals.yml」が数分で反映。毎日0:05にも動いて期限切れを消す
 
 ## アフィリエイト（ミルク単価くらべと同じキーを使う）
