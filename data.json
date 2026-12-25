@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T06:07+09:00",
+  "updated": "2026-12-25T10:31+09:00",
   "sources": [
     "楽天市場",
     "Yahoo!ショッピング",
@@ -15,6 +15,21 @@
       "type": "テープ",
       "size": "新生児",
       "offers": [
+        {
+          "mall": "楽天",
+          "shop": "コジマ楽天市場店",
+          "item_name": "P＆G　(ケース販売)パンパースさらさらケア テープ / スーパ-ジャンボ 新生児68枚(5kgまで)×4",
+          "price": 7280,
+          "postage_separate": false,
+          "shipping_estimate": 0,
+          "total": 7280,
+          "sheets": 272,
+          "per_sheet": 26.76,
+          "point_rate": 10,
+          "per_sheet_after_points": 24.09,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mv5.soi16c50.g00r8mv5.soi17e2e/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4987176404237%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F11779351%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/r-kojima/cabinet/n0000001964/4987176404237_1.jpg?_ex=128x128"
+        },
         {
           "mall": "Yahoo!",
           "shop": "コジマYahoo!店",
@@ -149,35 +164,20 @@
           "per_sheet_after_points": 28.68,
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsuruha%2F10187807.html",
           "image": "https://item-shopping.c.yimg.jp/i/g/tsuruha_10187807"
-        },
-        {
-          "mall": "楽天",
-          "shop": "快適インテリア",
-          "item_name": "【4個セット】パンパースさらさらケア テープ／スーパ−ジャンボ新生児68枚（5kgまで） パンパース ぱんぱーす Pampers p&g オムツ おむつ 紙オムツ 紙おむつ 新生児 赤ちゃん パンパース",
-          "price": 7970,
-          "postage_separate": false,
-          "shipping_estimate": 0,
-          "total": 7970,
-          "sheets": 272,
-          "per_sheet": 29.3,
-          "point_rate": 1,
-          "per_sheet_after_points": 29.01,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00sucs5.soi16101.g00sucs5.soi174b2/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Finskagu%2F7263180%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Finskagu%2Fi%2F10034744%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/inskagu/cabinet/tasya159/7263180-p.jpg?_ex=128x128"
         }
       ],
       "stats": {
         "fetched": 220,
         "サイズ違い・複数": 57,
         "除外ワード": 5,
-        "条件の言葉なし": 28,
         "枚数が読めない": 3,
-        "タイプ違い": 1,
+        "条件の言葉なし": 28,
+        "タイプ違い": 2,
         "安すぎて除外": 0,
-        "使えた件数": 83,
+        "使えた件数": 85,
         "malls": {
-          "Yahoo!": 7,
           "楽天": 2,
+          "Yahoo!": 7,
           "Amazon": 1
         }
       }
@@ -342,14 +342,14 @@
         }
       ],
       "stats": {
-        "fetched": 182,
-        "サイズ違い・複数": 12,
+        "fetched": 183,
+        "サイズ違い・複数": 11,
         "除外ワード": 9,
-        "条件の言葉なし": 63,
-        "枚数が読めない": 2,
+        "条件の言葉なし": 64,
         "タイプ違い": 8,
+        "枚数が読めない": 2,
         "安すぎて除外": 1,
-        "使えた件数": 56,
+        "使えた件数": 55,
         "malls": {
           "Amazon": 1,
           "Yahoo!": 9
@@ -516,14 +516,14 @@
         }
       ],
       "stats": {
-        "fetched": 193,
-        "サイズ違い・複数": 3,
+        "fetched": 196,
+        "サイズ違い・複数": 5,
         "除外ワード": 16,
         "枚数が読めない": 19,
-        "条件の言葉なし": 49,
+        "条件の言葉なし": 47,
         "タイプ違い": 21,
         "安すぎて除外": 0,
-        "使えた件数": 62,
+        "使えた件数": 65,
         "malls": {
           "Amazon": 1,
           "Yahoo!": 9
@@ -690,14 +690,15 @@
         }
       ],
       "stats": {
-        "fetched": 215,
+        "fetched": 214,
         "サイズ違い・複数": 29,
-        "除外ワード": 32,
-        "条件の言葉なし": 18,
-        "枚数が読めない": 12,
-        "タイプ違い": 13,
+        "除外ワード": 31,
+        "条件の言葉なし": 17,
+        "単価が不自然": 1,
+        "枚数が読めない": 11,
+        "タイプ違い": 12,
         "安すぎて除外": 0,
-        "使えた件数": 81,
+        "使えた件数": 82,
         "malls": {
           "Amazon": 1,
           "楽天": 1,
@@ -866,12 +867,12 @@
       ],
       "stats": {
         "fetched": 216,
-        "サイズ違い・複数": 22,
+        "サイズ違い・複数": 21,
         "タイプ違い": 2,
-        "枚数が読めない": 4,
-        "条件の言葉なし": 19,
+        "枚数が読めない": 6,
+        "条件の言葉なし": 20,
         "安すぎて除外": 0,
-        "使えた件数": 69,
+        "使えた件数": 67,
         "malls": {
           "Yahoo!": 7,
           "Amazon": 1,
@@ -960,7 +961,7 @@
           "point_rate": 1,
           "per_sheet_after_points": 38.39,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00uxac5.soi168ec.g00uxac5.soi171b4/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fysmarket%2Fys1432%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fysmarket%2Fi%2F10001475%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ysmarket/cabinet/ysth26121401/ys1432-v1.jpg?_ex=128x128"
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ysmarket/cabinet/cs132/ys1432-261224-r1.jpg?_ex=128x128"
         },
         {
           "mall": "Yahoo!",
@@ -1041,12 +1042,12 @@
       "stats": {
         "fetched": 219,
         "サイズ違い・複数": 42,
-        "除外ワード": 6,
+        "除外ワード": 7,
         "単価が不自然": 3,
         "タイプ違い": 5,
         "条件の言葉なし": 15,
         "安すぎて除外": 0,
-        "使えた件数": 95,
+        "使えた件数": 93,
         "malls": {
           "Yahoo!": 5,
           "楽天": 3,
@@ -1214,13 +1215,14 @@
         }
       ],
       "stats": {
-        "fetched": 219,
-        "サイズ違い・複数": 111,
+        "fetched": 218,
+        "サイズ違い・複数": 109,
         "除外ワード": 4,
         "単価が不自然": 2,
-        "条件の言葉なし": 12,
+        "条件の言葉なし": 11,
+        "タイプ違い": 1,
         "安すぎて除外": 0,
-        "使えた件数": 54,
+        "使えた件数": 55,
         "malls": {
           "楽天": 2,
           "Yahoo!": 6,
@@ -1388,11 +1390,11 @@
         }
       ],
       "stats": {
-        "fetched": 209,
-        "サイズ違い・複数": 32,
+        "fetched": 206,
         "除外ワード": 2,
-        "単価が不自然": 10,
-        "条件の言葉なし": 18,
+        "サイズ違い・複数": 30,
+        "単価が不自然": 11,
+        "条件の言葉なし": 16,
         "安すぎて除外": 0,
         "使えた件数": 73,
         "malls": {
@@ -1424,6 +1426,21 @@
           "per_sheet_after_points": 26.99,
           "url": "https://www.amazon.co.jp/dp/B0CCJ338PF?tag=omutsu-tanka-22&linkCode=osi&th=1&psc=1",
           "image": "https://m.media-amazon.com/images/I/41VpPz-5GdL._SL160_.jpg"
+        },
+        {
+          "mall": "楽天",
+          "shop": "コジマ楽天市場店",
+          "item_name": "P＆G　(ケース販売) パンパース はじめての肌へのいちばん テープ ウルトラジャンボ 新生児(5kgまで) 72枚×3個",
+          "price": 5980,
+          "postage_separate": false,
+          "shipping_estimate": 0,
+          "total": 5980,
+          "sheets": 216,
+          "per_sheet": 27.69,
+          "point_rate": 10,
+          "per_sheet_after_points": 24.92,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mv5.soi16c50.g00r8mv5.soi17e2e/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4987176206978%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F11446306%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/r-kojima/cabinet/n0000000947/4987176206978_1.jpg?_ex=128x128"
         },
         {
           "mall": "Yahoo!",
@@ -1484,21 +1501,6 @@
           "per_sheet_after_points": 29.24,
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F2980000615207.html",
           "image": "https://item-shopping.c.yimg.jp/i/g/aprice_2980000615207"
-        },
-        {
-          "mall": "楽天",
-          "shop": "コジマ楽天市場店",
-          "item_name": "P＆G　(ケース販売) パンパース はじめての肌へのいちばん テープ ウルトラジャンボ 新生児(5kgまで) 72枚×3個",
-          "price": 6430,
-          "postage_separate": false,
-          "shipping_estimate": 0,
-          "total": 6430,
-          "sheets": 216,
-          "per_sheet": 29.77,
-          "point_rate": 10,
-          "per_sheet_after_points": 26.79,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mv5.soi16c50.g00r8mv5.soi17e2e/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4987176206978%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F11446306%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/r-kojima/cabinet/n0000000947/4987176206978_1.jpg?_ex=128x128"
         },
         {
           "mall": "楽天",
@@ -1563,16 +1565,16 @@
       ],
       "stats": {
         "fetched": 220,
-        "サイズ違い・複数": 44,
+        "サイズ違い・複数": 41,
         "除外ワード": 5,
         "タイプ違い": 5,
-        "条件の言葉なし": 14,
+        "条件の言葉なし": 15,
         "安すぎて除外": 0,
         "使えた件数": 90,
         "malls": {
           "Amazon": 1,
-          "Yahoo!": 5,
-          "楽天": 4
+          "楽天": 4,
+          "Yahoo!": 5
         }
       }
     },
@@ -1736,15 +1738,15 @@
         }
       ],
       "stats": {
-        "fetched": 218,
-        "サイズ違い・複数": 14,
+        "fetched": 219,
+        "サイズ違い・複数": 15,
         "除外ワード": 3,
-        "条件の言葉なし": 36,
+        "条件の言葉なし": 35,
         "枚数が読めない": 7,
-        "タイプ違い": 5,
+        "タイプ違い": 6,
         "単価が不自然": 1,
         "安すぎて除外": 0,
-        "使えた件数": 103,
+        "使えた件数": 101,
         "malls": {
           "Amazon": 1,
           "Yahoo!": 7,
@@ -1915,12 +1917,12 @@
         "fetched": 190,
         "サイズ違い・複数": 7,
         "単価が不自然": 3,
-        "除外ワード": 21,
+        "除外ワード": 22,
         "枚数が読めない": 9,
-        "条件の言葉なし": 38,
+        "条件の言葉なし": 39,
         "タイプ違い": 9,
         "安すぎて除外": 1,
-        "使えた件数": 62,
+        "使えた件数": 60,
         "malls": {
           "Amazon": 2,
           "Yahoo!": 7,
@@ -2089,11 +2091,11 @@
       ],
       "stats": {
         "fetched": 160,
-        "サイズ違い・複数": 13,
+        "サイズ違い・複数": 12,
         "単価が不自然": 5,
         "枚数が読めない": 1,
         "条件の言葉なし": 27,
-        "タイプ違い": 7,
+        "タイプ違い": 8,
         "除外ワード": 39,
         "安すぎて除外": 0,
         "使えた件数": 44,
@@ -2266,10 +2268,10 @@
       "stats": {
         "fetched": 173,
         "サイズ違い・複数": 8,
-        "除外ワード": 20,
-        "タイプ違い": 11,
-        "枚数が読めない": 5,
-        "条件の言葉なし": 16,
+        "除外ワード": 19,
+        "タイプ違い": 10,
+        "枚数が読めない": 6,
+        "条件の言葉なし": 17,
         "安すぎて除外": 0,
         "使えた件数": 48,
         "malls": {
@@ -2426,26 +2428,26 @@
           "mall": "Yahoo!",
           "shop": "クスリのアオキhappy ヤフー店",
           "item_name": "パンパースはじめての肌へのいちばんパンツ　スーパージャンボ　Ｌ ３６枚×8個",
-          "price": 15256,
+          "price": 15098,
           "postage_separate": false,
           "shipping_estimate": 0,
-          "total": 15256,
+          "total": 15098,
           "sheets": 288,
-          "per_sheet": 52.97,
+          "per_sheet": 52.42,
           "point_rate": 1,
-          "per_sheet_after_points": 52.44,
+          "per_sheet_after_points": 51.9,
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkusuriaoki-happy%2F60000000029220.html",
           "image": "https://item-shopping.c.yimg.jp/i/g/kusuriaoki-happy_60000000029220"
         }
       ],
       "stats": {
         "fetched": 213,
-        "除外ワード": 19,
+        "除外ワード": 20,
         "サイズ違い・複数": 10,
-        "タイプ違い": 10,
+        "タイプ違い": 8,
         "単価が不自然": 8,
         "枚数が読めない": 5,
-        "条件の言葉なし": 21,
+        "条件の言葉なし": 23,
         "安すぎて除外": 0,
         "使えた件数": 76,
         "malls": {
@@ -2616,12 +2618,12 @@
       ],
       "stats": {
         "fetched": 219,
-        "除外ワード": 24,
-        "サイズ違い・複数": 35,
-        "単価が不自然": 7,
-        "タイプ違い": 4,
+        "除外ワード": 23,
+        "サイズ違い・複数": 31,
+        "単価が不自然": 6,
+        "タイプ違い": 3,
         "枚数が読めない": 3,
-        "条件の言葉なし": 26,
+        "条件の言葉なし": 28,
         "安すぎて除外": 0,
         "使えた件数": 63,
         "malls": {
@@ -2639,10 +2641,10 @@
       "size": "ビッグより大きい",
       "offers": [],
       "stats": {
-        "fetched": 43,
+        "fetched": 40,
         "サイズ違い・複数": 5,
-        "除外ワード": 5,
-        "条件の言葉なし": 32,
+        "除外ワード": 4,
+        "条件の言葉なし": 30,
         "タイプ違い": 1,
         "使えた件数": 0,
         "malls": {}
@@ -2733,18 +2735,18 @@
         },
         {
           "mall": "Yahoo!",
-          "shop": "コメリドットコム",
-          "item_name": "花王　メリーズ　エアスルー　テープ　新生児用５０００ｇまで　６８枚 4個セット",
-          "price": 6320,
-          "postage_separate": true,
-          "shipping_estimate": 800,
-          "total": 7120,
+          "shop": "春かぜ千里 日用良品",
+          "item_name": "（1ケース販売）「メリーズ　エアスルー　テープ　新生児用５０００ｇまで　６８枚入り」　4個の詰合せ",
+          "price": 7272,
+          "postage_separate": false,
+          "shipping_estimate": 0,
+          "total": 7272,
           "sheets": 272,
-          "per_sheet": 26.18,
+          "per_sheet": 26.74,
           "point_rate": 1,
-          "per_sheet_after_points": 25.94,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkomeri%2F4901301437693.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/komeri_4901301437693"
+          "per_sheet_after_points": 26.47,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwakeari%2Fcase4901301437693.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/wakeari_case4901301437693"
         },
         {
           "mall": "Yahoo!",
@@ -2811,11 +2813,11 @@
         "fetched": 220,
         "サイズ違い・複数": 25,
         "タイプ違い": 4,
-        "除外ワード": 90,
+        "除外ワード": 88,
         "枚数が読めない": 4,
-        "条件の言葉なし": 21,
+        "条件の言葉なし": 20,
         "安すぎて除外": 1,
-        "使えた件数": 63,
+        "使えた件数": 62,
         "malls": {
           "楽天": 4,
           "Amazon": 1,
@@ -2834,17 +2836,17 @@
         {
           "mall": "Amazon",
           "shop": "Amazon.co.jp",
-          "item_name": "メリーズ Merries 【テープ Sサイズ】さらさらエアスルー (4~8kg) 74枚 【Amazon.co.jp限定】",
-          "price": 1932,
+          "item_name": "メリーズ 【テープ Sサイズ】さらさらエアスルー (4~8kg)296枚 (74枚×4) [ケース品] 【Amazon.co.jp限定】",
+          "price": 7281,
           "postage_separate": false,
           "shipping_estimate": 0,
-          "total": 1932,
-          "sheets": 74,
-          "per_sheet": 26.11,
+          "total": 7281,
+          "sheets": 296,
+          "per_sheet": 24.6,
           "point_rate": 1,
-          "per_sheet_after_points": 25.85,
-          "url": "https://www.amazon.co.jp/dp/B0CXDY7PK8?tag=omutsu-tanka-22&linkCode=osi&th=1&psc=1",
-          "image": "https://m.media-amazon.com/images/I/41aYL2u1EqL._SL160_.jpg"
+          "per_sheet_after_points": 24.35,
+          "url": "https://www.amazon.co.jp/dp/B0CXDY7JDK?tag=omutsu-tanka-22&linkCode=osi&th=1&psc=1",
+          "image": "https://m.media-amazon.com/images/I/51U2LJbDpWL._SL160_.jpg"
         },
         {
           "mall": "楽天",
@@ -2985,12 +2987,12 @@
       "stats": {
         "fetched": 220,
         "サイズ違い・複数": 7,
-        "枚数が読めない": 4,
+        "枚数が読めない": 2,
         "除外ワード": 43,
-        "条件の言葉なし": 69,
-        "タイプ違い": 7,
-        "安すぎて除外": 2,
-        "使えた件数": 67,
+        "条件の言葉なし": 70,
+        "タイプ違い": 8,
+        "安すぎて除外": 0,
+        "使えた件数": 71,
         "malls": {
           "Amazon": 1,
           "楽天": 4,
@@ -3009,17 +3011,17 @@
         {
           "mall": "Amazon",
           "shop": "Amazon.co.jp",
-          "item_name": "【Amazon.co.jp限定】【テープ Mサイズ】メリーズさらさらエアスルー (6~11kg)62枚",
-          "price": 1799,
+          "item_name": "メリーズ 【テープ Mサイズ】さらさらエアスルー (6~11kg)248枚 (62枚×4) [ケース品] 【Amazon.co.jp限定】",
+          "price": 7884,
           "postage_separate": false,
           "shipping_estimate": 0,
-          "total": 1799,
-          "sheets": 62,
-          "per_sheet": 29.02,
+          "total": 7884,
+          "sheets": 248,
+          "per_sheet": 31.79,
           "point_rate": 1,
-          "per_sheet_after_points": 28.73,
-          "url": "https://www.amazon.co.jp/dp/B0DJPBZ5JR?tag=omutsu-tanka-22&linkCode=osi&th=1&psc=1",
-          "image": "https://m.media-amazon.com/images/I/41gTs16Hn0L._SL160_.jpg"
+          "per_sheet_after_points": 31.47,
+          "url": "https://www.amazon.co.jp/dp/B0CXDZ5MNR?tag=omutsu-tanka-22&linkCode=osi&th=1&psc=1",
+          "image": "https://m.media-amazon.com/images/I/51soih1EpmL._SL160_.jpg"
         },
         {
           "mall": "Yahoo!",
@@ -3160,13 +3162,13 @@
       "stats": {
         "fetched": 217,
         "サイズ違い・複数": 9,
-        "除外ワード": 58,
+        "除外ワード": 54,
         "単価が不自然": 1,
         "枚数が読めない": 2,
-        "条件の言葉なし": 65,
+        "条件の言葉なし": 67,
         "タイプ違い": 3,
-        "安すぎて除外": 0,
-        "使えた件数": 63,
+        "安すぎて除外": 2,
+        "使えた件数": 64,
         "malls": {
           "Amazon": 1,
           "Yahoo!": 4,
@@ -3185,8 +3187,8 @@
       "stats": {
         "fetched": 131,
         "除外ワード": 8,
-        "条件の言葉なし": 111,
-        "タイプ違い": 11,
+        "条件の言葉なし": 112,
+        "タイプ違い": 10,
         "サイズ違い・複数": 1,
         "使えた件数": 0,
         "malls": {}
@@ -3354,12 +3356,12 @@
       "stats": {
         "fetched": 201,
         "サイズ違い・複数": 31,
-        "除外ワード": 42,
+        "除外ワード": 43,
         "枚数が読めない": 1,
         "タイプ違い": 6,
-        "条件の言葉なし": 32,
+        "条件の言葉なし": 33,
         "安すぎて除外": 1,
-        "使えた件数": 58,
+        "使えた件数": 57,
         "malls": {
           "Amazon": 1,
           "Yahoo!": 6,
@@ -3528,7 +3530,7 @@
       ],
       "stats": {
         "fetched": 207,
-        "除外ワード": 34,
+        "除外ワード": 33,
         "サイズ違い・複数": 40,
         "単価が不自然": 2,
         "条件の言葉なし": 23,
@@ -3642,21 +3644,6 @@
         },
         {
           "mall": "Yahoo!",
-          "shop": "クスリのアオキsunny ヤフー店",
-          "item_name": "メリーズ　エアスルー　パンツ　ビッグサイズ ４６枚 花王×3個",
-          "price": 6107,
-          "postage_separate": false,
-          "shipping_estimate": 0,
-          "total": 6107,
-          "sheets": 138,
-          "per_sheet": 44.25,
-          "point_rate": 1,
-          "per_sheet_after_points": 43.81,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkusuriaoki-sunny%2F60000000030590.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/kusuriaoki-sunny_60000000030590"
-        },
-        {
-          "mall": "Yahoo!",
           "shop": "クスリのアオキhappy ヤフー店",
           "item_name": "メリーズ　エアスルー　パンツ　ビッグサイズ ４６枚 花王×3個",
           "price": 6137,
@@ -3699,20 +3686,35 @@
           "per_sheet_after_points": 45.66,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00rqsz5.soi165bd.g00rqsz5.soi17807/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsukiyo%2F4901301426017%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmatsukiyo%2Fi%2F10541286%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/matsukiyo/cabinet/d0086/4901301426017_1.jpg?_ex=128x128"
+        },
+        {
+          "mall": "楽天",
+          "shop": "E-COST",
+          "item_name": "【 コストコ 】メリーズ パンツ ビッグ XL 138枚 46枚×3パック 12～22kg 花王 Merries パンツタイプ おむつ 紙おむつ 男女共用 大容量 まとめ買い",
+          "price": 6398,
+          "postage_separate": false,
+          "shipping_estimate": 0,
+          "total": 6398,
+          "sheets": 138,
+          "per_sheet": 46.36,
+          "point_rate": 1,
+          "per_sheet_after_points": 45.9,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00uczg5.soi160ea.g00uczg5.soi1758d/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgotochi%2Fco67492%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgotochi%2Fi%2F10005630%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/gotochi/cabinet/biiino/item/main-image/20260830175234_1.jpg?_ex=128x128"
         }
       ],
       "stats": {
         "fetched": 216,
-        "除外ワード": 38,
-        "サイズ違い・複数": 62,
+        "除外ワード": 36,
+        "サイズ違い・複数": 65,
         "単価が不自然": 16,
-        "条件の言葉なし": 12,
+        "条件の言葉なし": 11,
         "タイプ違い": 1,
         "安すぎて除外": 1,
-        "使えた件数": 60,
+        "使えた件数": 61,
         "malls": {
-          "Yahoo!": 8,
-          "楽天": 2
+          "Yahoo!": 7,
+          "楽天": 3
         }
       }
     },
@@ -3753,21 +3755,6 @@
           "per_sheet_after_points": 64.35,
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4901301442970x3.html",
           "image": "https://item-shopping.c.yimg.jp/i/g/sundrugec_4901301442970x3"
-        },
-        {
-          "mall": "Yahoo!",
-          "shop": "ウエルシア",
-          "item_name": "花王　メリーズ　ぐっすりパンツ　ビッグより大きいサイズ　24枚×3個セット",
-          "price": 4884,
-          "postage_separate": false,
-          "shipping_estimate": 0,
-          "total": 4884,
-          "sheets": 72,
-          "per_sheet": 67.83,
-          "point_rate": 1,
-          "per_sheet_after_points": 67.16,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fehac%2F4901301452214-3.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/ehac_4901301452214-3"
         },
         {
           "mall": "Yahoo!",
@@ -3813,6 +3800,21 @@
           "per_sheet_after_points": 76.63,
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2Frx51981%2F",
           "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_rx51981"
+        },
+        {
+          "mall": "Yahoo!",
+          "shop": "ウエルシア",
+          "item_name": "花王　メリーズ　ぐっすりパンツ　ビッグより大きいサイズ　24枚×3個セット",
+          "price": 5580,
+          "postage_separate": false,
+          "shipping_estimate": 0,
+          "total": 5580,
+          "sheets": 72,
+          "per_sheet": 77.5,
+          "point_rate": 1,
+          "per_sheet_after_points": 76.72,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fehac%2F4901301452214-3.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/ehac_4901301452214-3"
         },
         {
           "mall": "Yahoo!",
@@ -4051,15 +4053,15 @@
         }
       ],
       "stats": {
-        "fetched": 206,
-        "タイプ違い": 19,
+        "fetched": 199,
+        "タイプ違い": 18,
         "除外ワード": 3,
         "サイズ違い・複数": 11,
         "単価が不自然": 2,
-        "条件の言葉なし": 20,
-        "枚数が読めない": 1,
+        "条件の言葉なし": 19,
+        "枚数が読めない": 2,
         "安すぎて除外": 0,
-        "使えた件数": 97,
+        "使えた件数": 92,
         "malls": {
           "Amazon": 1,
           "楽天": 4,
@@ -4227,9 +4229,9 @@
         }
       ],
       "stats": {
-        "fetched": 156,
+        "fetched": 155,
         "単価が不自然": 6,
-        "タイプ違い": 17,
+        "タイプ違い": 16,
         "サイズ違い・複数": 19,
         "条件の言葉なし": 45,
         "除外ワード": 1,
@@ -4402,10 +4404,10 @@
         }
       ],
       "stats": {
-        "fetched": 147,
-        "条件の言葉なし": 41,
+        "fetched": 144,
+        "条件の言葉なし": 40,
         "タイプ違い": 19,
-        "サイズ違い・複数": 11,
+        "サイズ違い・複数": 10,
         "枚数が読めない": 1,
         "除外ワード": 1,
         "安すぎて除外": 0,
@@ -4426,11 +4428,10 @@
       "size": "L",
       "offers": [],
       "stats": {
-        "fetched": 31,
-        "タイプ違い": 13,
-        "条件の言葉なし": 12,
-        "除外ワード": 1,
-        "サイズ違い・複数": 5,
+        "fetched": 27,
+        "タイプ違い": 15,
+        "条件の言葉なし": 9,
+        "サイズ違い・複数": 3,
         "使えた件数": 0,
         "malls": {}
       }
@@ -4595,14 +4596,14 @@
         }
       ],
       "stats": {
-        "fetched": 130,
-        "サイズ違い・複数": 30,
+        "fetched": 128,
+        "サイズ違い・複数": 28,
         "タイプ違い": 11,
         "単価が不自然": 2,
-        "条件の言葉なし": 24,
-        "除外ワード": 4,
+        "条件の言葉なし": 23,
+        "除外ワード": 5,
         "安すぎて除外": 0,
-        "使えた件数": 48,
+        "使えた件数": 47,
         "malls": {
           "Yahoo!": 8,
           "Amazon": 2
@@ -4769,12 +4770,12 @@
         }
       ],
       "stats": {
-        "fetched": 99,
-        "サイズ違い・複数": 26,
+        "fetched": 98,
+        "サイズ違い・複数": 27,
         "単価が不自然": 2,
         "タイプ違い": 2,
         "枚数が読めない": 2,
-        "条件の言葉なし": 12,
+        "条件の言葉なし": 10,
         "除外ワード": 4,
         "安すぎて除外": 0,
         "使えた件数": 41,
@@ -4945,13 +4946,13 @@
         }
       ],
       "stats": {
-        "fetched": 96,
-        "サイズ違い・複数": 22,
+        "fetched": 97,
+        "サイズ違い・複数": 21,
         "単価が不自然": 3,
         "枚数が読めない": 2,
         "タイプ違い": 7,
-        "条件の言葉なし": 13,
-        "除外ワード": 1,
+        "条件の言葉なし": 14,
+        "除外ワード": 2,
         "安すぎて除外": 0,
         "使えた件数": 36,
         "malls": {
@@ -4997,6 +4998,21 @@
           "per_sheet_after_points": 23.07,
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Funicharm-yp%2F100640.html",
           "image": "https://item-shopping.c.yimg.jp/i/g/unicharm-yp_100640"
+        },
+        {
+          "mall": "楽天",
+          "shop": "サンドラッグe-shop",
+          "item_name": "ユニチャーム ムーニー エアフィット お誕生〜3000g 新生児用 テープタイプ 64枚 【3個セット】",
+          "price": 4500,
+          "postage_separate": false,
+          "shipping_estimate": 0,
+          "total": 4500,
+          "sheets": 192,
+          "per_sheet": 23.44,
+          "point_rate": 1,
+          "per_sheet_after_points": 23.2,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qvyf5.soi16683.g00qvyf5.soi17fc3/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsundrug%2F4903111210947x3%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsundrug%2Fi%2F10107627%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sundrug/cabinet/202603_4/4903111210947.jpg?_ex=128x128"
         },
         {
           "mall": "Yahoo!",
@@ -5102,32 +5118,17 @@
           "per_sheet_after_points": 25.18,
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnetbaby%2Fa62615xxx.html",
           "image": "https://item-shopping.c.yimg.jp/i/g/netbaby_a62615xxx"
-        },
-        {
-          "mall": "楽天",
-          "shop": "ユニ・チャームダイレクトショップ",
-          "item_name": "moony テープ 新生児サイズ 誕生〜生後3ヵ月【ムーニー マシュマロ肌ごこちモレ安心新生児 76枚×4袋】 お誕生〜5000g テープ型ベビー用紙オムツ 低刺激 フィットギャザー 弱酸性シート ユニ・チャーム公式ショップ 新生児 マシュマロフィット設計 幅広ピタッとギャザー",
-          "price": 7084,
-          "postage_separate": true,
-          "shipping_estimate": 800,
-          "total": 7884,
-          "sheets": 304,
-          "per_sheet": 25.93,
-          "point_rate": 1,
-          "per_sheet_after_points": 25.7,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00q2155.soi160b4.g00q2155.soi17f63/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Funicharm%2F100640%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Funicharm%2Fi%2F10001854%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/unicharm/cabinet/baby/moony/100640.jpg?_ex=128x128"
         }
       ],
       "stats": {
         "fetched": 220,
-        "除外ワード": 24,
+        "除外ワード": 20,
         "タイプ違い": 6,
         "枚数が読めない": 9,
-        "サイズ違い・複数": 3,
-        "条件の言葉なし": 13,
+        "サイズ違い・複数": 4,
+        "条件の言葉なし": 15,
         "安すぎて除外": 1,
-        "使えた件数": 78,
+        "使えた件数": 77,
         "malls": {
           "Amazon": 1,
           "Yahoo!": 5,
@@ -5301,7 +5302,7 @@
         "条件の言葉なし": 75,
         "サイズ違い・複数": 2,
         "安すぎて除外": 3,
-        "使えた件数": 70,
+        "使えた件数": 69,
         "malls": {
           "Amazon": 1,
           "Yahoo!": 4,
@@ -5320,17 +5321,17 @@
         {
           "mall": "Amazon",
           "shop": "Amazon.co.jp",
-          "item_name": "【テープ Mサイズ】ムーニー マシュマロ肌ごこち モレ安心 オムツ M サイズ 6~11kg 54枚 | ゆるうんちストッパーでモレ０へ、マシュマロフィット設計でお肌もモレも安心、無添加弱酸性シート、最大12時間吸収、おむつ、オムツ、おむつm、オムツm",
-          "price": 1545,
+          "item_name": "【テープ Mサイズ】ムーニー マシュマロ肌ごこち モレ安心 オムツ 6~11kg 216枚(54枚×4) [ケース品] | ゆるうんちストッパーでモレ０へ、マシュマロフィット設計でお肌もモレも安心、無添加弱酸性シート、おしりガイド、最大12時間吸収、おむつ、オムツ、おむつ m、オムツ m",
+          "price": 6512,
           "postage_separate": false,
           "shipping_estimate": 0,
-          "total": 1545,
-          "sheets": 54,
-          "per_sheet": 28.61,
+          "total": 6512,
+          "sheets": 216,
+          "per_sheet": 30.15,
           "point_rate": 1,
-          "per_sheet_after_points": 28.32,
-          "url": "https://www.amazon.co.jp/dp/B0FTMMP6RY?tag=omutsu-tanka-22&linkCode=osi&th=1&psc=1",
-          "image": "https://m.media-amazon.com/images/I/41h7c1DTzxL._SL160_.jpg"
+          "per_sheet_after_points": 29.85,
+          "url": "https://www.amazon.co.jp/dp/B0FTMPRLHR?tag=omutsu-tanka-22&linkCode=osi&th=1&psc=1",
+          "image": "https://m.media-amazon.com/images/I/41Iqa5l1YpL._SL160_.jpg"
         },
         {
           "mall": "楽天",
@@ -5376,21 +5377,6 @@
           "per_sheet_after_points": 33.7,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00uvg25.soi166e7.g00uvg25.soi1727b/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fizuka%2Faj4009rakuten353fd0838f%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fizuka%2Fi%2F10001070%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/izuka/cabinet/onesell001/aj4009rakuten353fd0838f_0.jpg?_ex=128x128"
-        },
-        {
-          "mall": "楽天",
-          "shop": "ユニソロ 日用品 楽天市場店",
-          "item_name": "【大感謝祭★ 12/24(木) │ 01:59まで！300円OFF限定クーポン！】【テープ Mサイズ】ムーニー マシュマロ肌ごこち モレ安心 オムツ(54枚入×8パック) 6~11kg",
-          "price": 14400,
-          "postage_separate": true,
-          "shipping_estimate": 800,
-          "total": 15200,
-          "sheets": 432,
-          "per_sheet": 35.19,
-          "point_rate": 1,
-          "per_sheet_after_points": 34.85,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00umoj5.soi16a42.g00umoj5.soi17824/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Funisololife%2Fm008%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Funisololife%2Fi%2F10000482%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/unisololife/cabinet/11081207/11140514/12328102/65.jpg?_ex=128x128"
         },
         {
           "mall": "Yahoo!",
@@ -5466,17 +5452,32 @@
           "per_sheet_after_points": 36.62,
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2Fahk8560%2F",
           "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_ahk8560"
+        },
+        {
+          "mall": "楽天",
+          "shop": "生活雑貨 めも",
+          "item_name": "【テープ Mサイズ】ムーニー マシュマロ肌ごこち モレ安心 オムツ（6~11kg）54枚",
+          "price": 2014,
+          "postage_separate": false,
+          "shipping_estimate": 0,
+          "total": 2014,
+          "sheets": 54,
+          "per_sheet": 37.3,
+          "point_rate": 1,
+          "per_sheet_after_points": 36.92,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tz275.soi16907.g00tz275.soi17891/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fseikatsuzakkamemo%2F20260524221542_117%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fseikatsuzakkamemo%2Fi%2F10012486%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/seikatsuzakkamemo/cabinet/r_1617591069/20260524221542_117_1.jpg?_ex=128x128"
         }
       ],
       "stats": {
         "fetched": 218,
         "除外ワード": 34,
         "タイプ違い": 1,
-        "サイズ違い・複数": 30,
-        "単価が不自然": 2,
-        "条件の言葉なし": 72,
-        "安すぎて除外": 0,
-        "使えた件数": 53,
+        "サイズ違い・複数": 31,
+        "単価が不自然": 1,
+        "条件の言葉なし": 73,
+        "安すぎて除外": 1,
+        "使えた件数": 51,
         "malls": {
           "Amazon": 1,
           "楽天": 7,
@@ -5644,12 +5645,12 @@
         }
       ],
       "stats": {
-        "fetched": 207,
+        "fetched": 209,
         "除外ワード": 22,
         "タイプ違い": 1,
-        "サイズ違い・複数": 46,
-        "単価が不自然": 4,
-        "条件の言葉なし": 89,
+        "サイズ違い・複数": 47,
+        "単価が不自然": 3,
+        "条件の言葉なし": 91,
         "安すぎて除外": 1,
         "使えた件数": 27,
         "malls": {
@@ -5819,10 +5820,10 @@
       ],
       "stats": {
         "fetched": 69,
-        "サイズ違い・複数": 4,
+        "サイズ違い・複数": 5,
         "条件の言葉なし": 4,
         "安すぎて除外": 0,
-        "使えた件数": 43,
+        "使えた件数": 42,
         "malls": {
           "Yahoo!": 7,
           "Amazon": 1,
@@ -5990,9 +5991,9 @@
         }
       ],
       "stats": {
-        "fetched": 74,
-        "サイズ違い・複数": 5,
-        "条件の言葉なし": 4,
+        "fetched": 78,
+        "サイズ違い・複数": 8,
+        "条件の言葉なし": 5,
         "安すぎて除外": 0,
         "使えた件数": 48,
         "malls": {
@@ -6163,8 +6164,8 @@
       ],
       "stats": {
         "fetched": 125,
-        "サイズ違い・複数": 9,
-        "条件の言葉なし": 17,
+        "サイズ違い・複数": 8,
+        "条件の言葉なし": 18,
         "安すぎて除外": 1,
         "使えた件数": 65,
         "malls": {
@@ -6183,9 +6184,9 @@
       "size": "ビッグより大きい",
       "offers": [],
       "stats": {
-        "fetched": 13,
+        "fetched": 14,
         "条件の言葉なし": 8,
-        "サイズ違い・複数": 5,
+        "サイズ違い・複数": 6,
         "使えた件数": 0,
         "malls": {}
       }
@@ -6320,21 +6321,6 @@
         },
         {
           "mall": "Yahoo!",
-          "shop": "あずきぱれっと",
-          "item_name": "【パンツ Mたっち】 ムーニーマン マシュマロ肌ごこち モレ安心 Mたっち オムツ 6~12kg 204枚",
-          "price": 8606,
-          "postage_separate": false,
-          "shipping_estimate": 0,
-          "total": 8606,
-          "sheets": 204,
-          "per_sheet": 42.19,
-          "point_rate": 1,
-          "per_sheet_after_points": 41.76,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fazukipalette%2Fedbhlrpk24ymmp4jdl37nvnl3u.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/azukipalette_edbhlrpk24ymmp4jdl37nvnl3u"
-        },
-        {
-          "mall": "Yahoo!",
           "shop": "春かぜ千里 日用良品",
           "item_name": "（1ケース販売）「ムーニーマン　マシュマロ肌ごこちＭたっち　５２枚」　3個の詰合せ",
           "price": 6612,
@@ -6347,16 +6333,31 @@
           "per_sheet_after_points": 41.96,
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwakeari%2Fcase4903111152360.html",
           "image": "https://item-shopping.c.yimg.jp/i/g/wakeari_case4903111152360"
+        },
+        {
+          "mall": "Yahoo!",
+          "shop": "アイリスプラザ Yahoo!店",
+          "item_name": "ムーニーマン ベビー 紙おむつ おむつ (3個セット)ムーニーマン マシュマロ肌ごこちモレ安心 Mたっち52枚 ムーニー",
+          "price": 6780,
+          "postage_separate": false,
+          "shipping_estimate": 0,
+          "total": 6780,
+          "sheets": 156,
+          "per_sheet": 43.46,
+          "point_rate": 1,
+          "per_sheet_after_points": 43.03,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7368369.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7368369"
         }
       ],
       "stats": {
-        "fetched": 111,
+        "fetched": 109,
         "除外ワード": 5,
-        "条件の言葉なし": 35,
+        "条件の言葉なし": 34,
         "単価が不自然": 1,
-        "サイズ違い・複数": 12,
+        "サイズ違い・複数": 11,
         "安すぎて除外": 0,
-        "使えた件数": 39,
+        "使えた件数": 38,
         "malls": {
           "Amazon": 1,
           "Yahoo!": 7,
@@ -6525,12 +6526,12 @@
       ],
       "stats": {
         "fetched": 156,
-        "除外ワード": 5,
+        "除外ワード": 4,
         "単価が不自然": 1,
-        "条件の言葉なし": 15,
+        "条件の言葉なし": 16,
         "サイズ違い・複数": 3,
         "安すぎて除外": 0,
-        "使えた件数": 57,
+        "使えた件数": 54,
         "malls": {
           "Yahoo!": 6,
           "Amazon": 1,
@@ -6699,12 +6700,12 @@
       ],
       "stats": {
         "fetched": 205,
-        "除外ワード": 11,
+        "除外ワード": 10,
         "サイズ違い・複数": 88,
         "単価が不自然": 1,
         "条件の言葉なし": 4,
         "安すぎて除外": 1,
-        "使えた件数": 40,
+        "使えた件数": 39,
         "malls": {
           "Yahoo!": 4,
           "Amazon": 1,
@@ -6878,7 +6879,7 @@
         "サイズ違い・複数": 14,
         "条件の言葉なし": 4,
         "安すぎて除外": 0,
-        "使えた件数": 38,
+        "使えた件数": 39,
         "malls": {
           "Amazon": 1,
           "楽天": 3,
@@ -6955,21 +6956,6 @@
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/p-tano/cabinet/shohin200_06/260-4181.jpg?_ex=128x128"
         },
         {
-          "mall": "楽天",
-          "shop": "S4Gオンラインショップ",
-          "item_name": "【テープ 新生児】グーンプラス 敏感肌にやわらかタッチ (~5kg) 64枚 (ディズニーデザイン)",
-          "price": 2428,
-          "postage_separate": false,
-          "shipping_estimate": 0,
-          "total": 2428,
-          "sheets": 64,
-          "per_sheet": 37.94,
-          "point_rate": 1,
-          "per_sheet_after_points": 37.56,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tsrc5.soi16370.g00tsrc5.soi177e0/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fs4gshop%2F20250522225056_95%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fs4gshop%2Fi%2F10049760%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/s4gshop/cabinet/r_2024092843/20250522225056_95_1.jpg?_ex=128x128"
-        },
-        {
           "mall": "Yahoo!",
           "shop": "雑貨屋",
           "item_name": "大王製紙 グーンプラス 敏感肌にやわらかタッチ　テープ　 新生児サイズ６８枚",
@@ -6986,16 +6972,31 @@
         },
         {
           "mall": "楽天",
-          "shop": "actonlineshop",
-          "item_name": "【テープ 新生児】 グーンプラス 敏感肌にやわらかタッチ おむつ (~5kg) 64枚 (ディズニーデザイン)",
-          "price": 2462,
+          "shop": "S4Gオンラインショップ",
+          "item_name": "【テープ 新生児】グーンプラス 敏感肌にやわらかタッチ (~5kg) 64枚 (ディズニーデザイン)",
+          "price": 2437,
           "postage_separate": false,
           "shipping_estimate": 0,
-          "total": 2462,
+          "total": 2437,
           "sheets": 64,
-          "per_sheet": 38.47,
+          "per_sheet": 38.08,
           "point_rate": 1,
-          "per_sheet_after_points": 38.08,
+          "per_sheet_after_points": 37.7,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tsrc5.soi16370.g00tsrc5.soi177e0/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fs4gshop%2F20250522225056_95%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fs4gshop%2Fi%2F10049760%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/s4gshop/cabinet/r_2024092843/20250522225056_95_1.jpg?_ex=128x128"
+        },
+        {
+          "mall": "楽天",
+          "shop": "actonlineshop",
+          "item_name": "【テープ 新生児】 グーンプラス 敏感肌にやわらかタッチ おむつ (~5kg) 64枚 (ディズニーデザイン)",
+          "price": 2471,
+          "postage_separate": false,
+          "shipping_estimate": 0,
+          "total": 2471,
+          "sheets": 64,
+          "per_sheet": 38.61,
+          "point_rate": 1,
+          "per_sheet_after_points": 38.22,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00uq9u5.soi165d3.g00uq9u5.soi17a17/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Factonlineshop%2Facton26bf137ceada%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Factonlineshop%2Fi%2F10025296%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/actonlineshop/cabinet/onesell027/acton26bf137ceada_0.jpg?_ex=128x128"
         },
@@ -7047,9 +7048,9 @@
       ],
       "stats": {
         "fetched": 50,
-        "サイズ違い・複数": 8,
+        "サイズ違い・複数": 7,
         "除外ワード": 4,
-        "条件の言葉なし": 24,
+        "条件の言葉なし": 25,
         "安すぎて除外": 0,
         "使えた件数": 12,
         "malls": {
@@ -7114,21 +7115,6 @@
         },
         {
           "mall": "楽天",
-          "shop": "NO1元気爽快",
-          "item_name": "グーンプラステープ 敏感肌にやわらかタッチ Sサイズ 1パック(62枚) 21001249 大王製紙#",
-          "price": 1877,
-          "postage_separate": true,
-          "shipping_estimate": 800,
-          "total": 2677,
-          "sheets": 62,
-          "per_sheet": 43.18,
-          "point_rate": 1,
-          "per_sheet_after_points": 42.87,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00u7v65.soi16f2a.g00u7v65.soi1711f/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgenki-sokai%2Fy126600-000-000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgenki-sokai%2Fi%2F10065944%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/genki-sokai/cabinet/m_y125000-y129999/s_6600/y126600-000-000.jpg?_ex=128x128"
-        },
-        {
-          "mall": "楽天",
           "shop": "介護の三ツ矢天狗",
           "item_name": "グーンプラステープ 敏感肌にやわらかタッチ Sサイズ 1パック(62枚) 21001249 大王製紙#",
           "price": 1877,
@@ -7141,6 +7127,21 @@
           "per_sheet_after_points": 42.87,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00rd925.soi16e82.g00rd925.soi17ea7/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyuzawakikaku%2Fy126600-000-000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyuzawakikaku%2Fi%2F10144834%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yuzawakikaku/cabinet/m_y125000-y129999/s_6600/y126600-000-000.jpg?_ex=128x128"
+        },
+        {
+          "mall": "楽天",
+          "shop": "NO1元気爽快",
+          "item_name": "グーンプラステープ 敏感肌にやわらかタッチ Sサイズ 1パック(62枚) 21001249 大王製紙#",
+          "price": 1877,
+          "postage_separate": true,
+          "shipping_estimate": 800,
+          "total": 2677,
+          "sheets": 62,
+          "per_sheet": 43.18,
+          "point_rate": 1,
+          "per_sheet_after_points": 42.87,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00u7v65.soi16f2a.g00u7v65.soi1711f/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgenki-sokai%2Fy126600-000-000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgenki-sokai%2Fi%2F10065944%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/genki-sokai/cabinet/m_y125000-y129999/s_6600/y126600-000-000.jpg?_ex=128x128"
         },
         {
           "mall": "Amazon",
@@ -7204,8 +7205,8 @@
         }
       ],
       "stats": {
-        "fetched": 56,
-        "サイズ違い・複数": 2,
+        "fetched": 55,
+        "サイズ違い・複数": 1,
         "除外ワード": 4,
         "単価が不自然": 1,
         "条件の言葉なし": 38,
@@ -7364,11 +7365,11 @@
         }
       ],
       "stats": {
-        "fetched": 51,
+        "fetched": 53,
         "サイズ違い・複数": 3,
         "タイプ違い": 5,
         "単価が不自然": 1,
-        "条件の言葉なし": 28,
+        "条件の言葉なし": 30,
         "安すぎて除外": 0,
         "使えた件数": 9,
         "malls": {
@@ -7418,21 +7419,6 @@
         },
         {
           "mall": "楽天",
-          "shop": "介護の三ツ矢天狗",
-          "item_name": "グーンプラステープ 敏感肌にやわらかタッチ Lサイズ 1パック(44枚) 21001261 大王製紙#",
-          "price": 1877,
-          "postage_separate": true,
-          "shipping_estimate": 800,
-          "total": 2677,
-          "sheets": 44,
-          "per_sheet": 60.84,
-          "point_rate": 1,
-          "per_sheet_after_points": 60.41,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00rd925.soi16e82.g00rd925.soi17ea7/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyuzawakikaku%2Fy126602-000-000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyuzawakikaku%2Fi%2F10144816%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yuzawakikaku/cabinet/m_y125000-y129999/s_6600/y126602-000-000.jpg?_ex=128x128"
-        },
-        {
-          "mall": "楽天",
           "shop": "NO1元気爽快",
           "item_name": "グーンプラステープ 敏感肌にやわらかタッチ Lサイズ 1パック(44枚) 21001261 大王製紙#",
           "price": 1877,
@@ -7445,6 +7431,21 @@
           "per_sheet_after_points": 60.41,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00u7v65.soi16f2a.g00u7v65.soi1711f/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgenki-sokai%2Fy126602-000-000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgenki-sokai%2Fi%2F10065956%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/genki-sokai/cabinet/m_y125000-y129999/s_6600/y126602-000-000.jpg?_ex=128x128"
+        },
+        {
+          "mall": "楽天",
+          "shop": "介護の三ツ矢天狗",
+          "item_name": "グーンプラステープ 敏感肌にやわらかタッチ Lサイズ 1パック(44枚) 21001261 大王製紙#",
+          "price": 1877,
+          "postage_separate": true,
+          "shipping_estimate": 800,
+          "total": 2677,
+          "sheets": 44,
+          "per_sheet": 60.84,
+          "point_rate": 1,
+          "per_sheet_after_points": 60.41,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00rd925.soi16e82.g00rd925.soi17ea7/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyuzawakikaku%2Fy126602-000-000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyuzawakikaku%2Fi%2F10144816%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yuzawakikaku/cabinet/m_y125000-y129999/s_6600/y126602-000-000.jpg?_ex=128x128"
         },
         {
           "mall": "Yahoo!",
@@ -7493,9 +7494,10 @@
         }
       ],
       "stats": {
-        "fetched": 22,
+        "fetched": 23,
         "サイズ違い・複数": 3,
         "条件の言葉なし": 12,
+        "タイプ違い": 1,
         "安すぎて除外": 0,
         "使えた件数": 7,
         "malls": {
@@ -7665,9 +7667,9 @@
         }
       ],
       "stats": {
-        "fetched": 95,
+        "fetched": 97,
         "サイズ違い・複数": 49,
-        "条件の言葉なし": 26,
+        "条件の言葉なし": 28,
         "単価が不自然": 2,
         "タイプ違い": 2,
         "安すぎて除外": 0,
@@ -7838,10 +7840,10 @@
         }
       ],
       "stats": {
-        "fetched": 93,
+        "fetched": 91,
         "サイズ違い・複数": 62,
         "除外ワード": 1,
-        "条件の言葉なし": 13,
+        "条件の言葉なし": 11,
         "単価が不自然": 1,
         "安すぎて除外": 0,
         "使えた件数": 15,
@@ -7874,21 +7876,6 @@
           "per_sheet_after_points": 48.98,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00scoy5.soi16091.g00scoy5.soi175b7/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsugartime%2Fkzder-31%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsugartime%2Fi%2F10125899%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sugartime/cabinet/kz/08354595/kzder-31.jpg?_ex=128x128"
-        },
-        {
-          "mall": "Yahoo!",
-          "shop": "KAMIYASAN",
-          "item_name": "大王製紙　グーンプラス　肌快適設計パンツ　BIGサイズ38枚　3パック　まとめ買い　送料無料",
-          "price": 5947,
-          "postage_separate": false,
-          "shipping_estimate": 0,
-          "total": 5947,
-          "sheets": 114,
-          "per_sheet": 52.17,
-          "point_rate": 1,
-          "per_sheet_after_points": 51.64,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkamiyasan%2F4902011842005.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/kamiyasan_4902011842005"
         },
         {
           "mall": "楽天",
@@ -8009,21 +7996,36 @@
           "per_sheet_after_points": 95.3,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00unb15.soi1650e.g00unb15.soi17127/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fomichi-store%2Fsh08l4y15l1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fomichi-store%2Fi%2F10862451%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/omichi-store/cabinet/rakutoolpic/systempic125/b08l4y15l1-00.jpg?_ex=128x128"
+        },
+        {
+          "mall": "Yahoo!",
+          "shop": "マイドラ生活総合館",
+          "item_name": "グーンプラス 肌快適設計 パンツ BIGサイズ(38枚入)  ベビー用品 日用品 衛生 紙おむつ 紙パンツ おむつ オムツ こども用 子供用 赤ちゃん グ〜ン Goon",
+          "price": 4103,
+          "postage_separate": false,
+          "shipping_estimate": 0,
+          "total": 4103,
+          "sheets": 38,
+          "per_sheet": 107.97,
+          "point_rate": 1,
+          "per_sheet_after_points": 106.89,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmaidora%2F4902011842005.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/maidora_4902011842005"
         }
       ],
       "stats": {
-        "fetched": 92,
+        "fetched": 91,
         "サイズ違い・複数": 46,
-        "条件の言葉なし": 22,
+        "条件の言葉なし": 20,
         "単価が不自然": 1,
         "枚数が読めない": 3,
-        "タイプ違い": 2,
+        "タイプ違い": 4,
         "安すぎて除外": 0,
-        "使えた件数": 11,
+        "使えた件数": 10,
         "malls": {
           "楽天": 8,
-          "Yahoo!": 1,
-          "Amazon": 1
+          "Amazon": 1,
+          "Yahoo!": 1
         }
       }
     },
@@ -8067,10 +8069,10 @@
         }
       ],
       "stats": {
-        "fetched": 23,
+        "fetched": 19,
         "サイズ違い・複数": 4,
         "枚数が読めない": 1,
-        "条件の言葉なし": 16,
+        "条件の言葉なし": 12,
         "使えた件数": 2,
         "malls": {
           "Yahoo!": 2
@@ -8238,12 +8240,12 @@
       ],
       "stats": {
         "fetched": 211,
-        "サイズ違い・複数": 20,
+        "サイズ違い・複数": 19,
         "単価が不自然": 29,
         "枚数が読めない": 4,
-        "条件の言葉なし": 2,
+        "条件の言葉なし": 3,
         "安すぎて除外": 0,
-        "使えた件数": 80,
+        "使えた件数": 79,
         "malls": {
           "楽天": 2,
           "Yahoo!": 7,
@@ -8411,13 +8413,13 @@
         }
       ],
       "stats": {
-        "fetched": 218,
-        "サイズ違い・複数": 19,
+        "fetched": 216,
+        "サイズ違い・複数": 17,
         "除外ワード": 2,
-        "枚数が読めない": 8,
+        "枚数が読めない": 9,
         "条件の言葉なし": 8,
         "安すぎて除外": 0,
-        "使えた件数": 91,
+        "使えた件数": 93,
         "malls": {
           "Amazon": 1,
           "Yahoo!": 5,
@@ -8494,6 +8496,21 @@
           "image": "https://m.media-amazon.com/images/I/41V3M5DOKCL._SL160_.jpg"
         },
         {
+          "mall": "楽天",
+          "shop": "サンドラッグe-shop",
+          "item_name": "大王製紙 グーンぐんぐん吸収パンツ　BIG　男女共用 50枚 【3個セット】",
+          "price": 5340,
+          "postage_separate": false,
+          "shipping_estimate": 0,
+          "total": 5340,
+          "sheets": 150,
+          "per_sheet": 35.6,
+          "point_rate": 1,
+          "per_sheet_after_points": 35.24,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qvyf5.soi16683.g00qvyf5.soi17fc3/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsundrug%2F4902011842906x3%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsundrug%2Fi%2F10067906%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sundrug/cabinet/202606_6/4902011842906.jpg?_ex=128x128"
+        },
+        {
           "mall": "Yahoo!",
           "shop": "サンドラッグe-shop",
           "item_name": "大王製紙 グーンぐんぐん吸収パンツ　ＢＩＧ　男女共用 50枚   【3個セット】",
@@ -8567,35 +8584,20 @@
           "per_sheet_after_points": 37.17,
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbefive%2F4902011114652.html",
           "image": "https://item-shopping.c.yimg.jp/i/g/befive_4902011114652"
-        },
-        {
-          "mall": "Yahoo!",
-          "shop": "ドラッグストアウェルネス",
-          "item_name": "《ケース》　大王製紙 エリエール グーンぐんぐん吸収パンツ BIGサイズ (50枚)×3個 ベビー 紙おむつ パンツタイプ グーン",
-          "price": 5636,
-          "postage_separate": false,
-          "shipping_estimate": 0,
-          "total": 5636,
-          "sheets": 150,
-          "per_sheet": 37.57,
-          "point_rate": 1,
-          "per_sheet_after_points": 37.2,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwellness-web%2F10147142.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/wellness-web_10147142"
         }
       ],
       "stats": {
         "fetched": 216,
         "サイズ違い・複数": 93,
         "除外ワード": 6,
-        "条件の言葉なし": 16,
+        "条件の言葉なし": 14,
         "枚数が読めない": 1,
         "安すぎて除外": 0,
-        "使えた件数": 61,
+        "使えた件数": 63,
         "malls": {
           "Amazon": 2,
-          "Yahoo!": 6,
-          "楽天": 2
+          "Yahoo!": 5,
+          "楽天": 3
         }
       }
     },
@@ -8759,14 +8761,14 @@
         }
       ],
       "stats": {
-        "fetched": 218,
-        "サイズ違い・複数": 26,
+        "fetched": 217,
+        "サイズ違い・複数": 23,
         "条件の言葉なし": 88,
         "単価が不自然": 4,
         "除外ワード": 1,
         "タイプ違い": 1,
         "安すぎて除外": 0,
-        "使えた件数": 64,
+        "使えた件数": 66,
         "malls": {
           "Amazon": 1,
           "Yahoo!": 7,
@@ -8904,6 +8906,21 @@
         },
         {
           "mall": "楽天",
+          "shop": "姫路流通センター",
+          "item_name": "【送料込・まとめ買い×4個セット】グーン ゆるうんちモレ0へ 新生児用 大容量 テープ 82枚 こども用紙おむつ",
+          "price": 9792,
+          "postage_separate": true,
+          "shipping_estimate": 800,
+          "total": 10592,
+          "sheets": 328,
+          "per_sheet": 32.29,
+          "point_rate": 1,
+          "per_sheet_after_points": 31.99,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00ru0o5.soi163e6.g00ru0o5.soi179fa/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fat-life%2F4902011124378-4%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fat-life%2Fi%2F12715309%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/at-life/cabinet/2025b/4902011124378.jpg?_ex=128x128"
+        },
+        {
+          "mall": "楽天",
           "shop": "ケンコウlife",
           "item_name": "【送料込・まとめ買い×4個セット】グーン ゆるうんちモレ0へ 新生児用 大容量 テープ 82枚 こども用紙おむつ",
           "price": 9905,
@@ -8916,31 +8933,16 @@
           "per_sheet_after_points": 32.34,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00sxal5.soi1647c.g00sxal5.soi17ffd/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyoikenkou%2F4902011124378-4%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyoikenkou%2Fi%2F10668506%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yoikenkou/cabinet/2025b/4902011124378.jpg?_ex=128x128"
-        },
-        {
-          "mall": "楽天",
-          "shop": "日用品&生活雑貨の店「カットコ」",
-          "item_name": "【送料込・まとめ買い×4個セット】グーン ゆるうんちモレ0へ 新生児用 大容量 テープ 82枚 こども用紙おむつ",
-          "price": 10109,
-          "postage_separate": true,
-          "shipping_estimate": 800,
-          "total": 10909,
-          "sheets": 328,
-          "per_sheet": 33.26,
-          "point_rate": 1,
-          "per_sheet_after_points": 32.95,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00rxl45.soi16b32.g00rxl45.soi17762/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fat-zakka%2F4902011124378-4%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fat-zakka%2Fi%2F10310843%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/at-zakka/cabinet/2025b/4902011124378.jpg?_ex=128x128"
         }
       ],
       "stats": {
-        "fetched": 167,
+        "fetched": 168,
         "サイズ違い・複数": 30,
         "除外ワード": 5,
-        "枚数が読めない": 1,
+        "枚数が読めない": 2,
         "単価が不自然": 16,
-        "タイプ違い": 18,
-        "条件の言葉なし": 20,
+        "タイプ違い": 20,
+        "条件の言葉なし": 19,
         "安すぎて除外": 1,
         "使えた件数": 33,
         "malls": {
@@ -9110,12 +9112,12 @@
         }
       ],
       "stats": {
-        "fetched": 166,
-        "サイズ違い・複数": 30,
+        "fetched": 164,
+        "サイズ違い・複数": 31,
         "除外ワード": 3,
         "単価が不自然": 19,
         "タイプ違い": 17,
-        "条件の言葉なし": 20,
+        "条件の言葉なし": 17,
         "安すぎて除外": 0,
         "使えた件数": 22,
         "malls": {
@@ -9285,11 +9287,11 @@
         }
       ],
       "stats": {
-        "fetched": 155,
+        "fetched": 160,
         "サイズ違い・複数": 29,
         "単価が不自然": 12,
-        "タイプ違い": 27,
-        "条件の言葉なし": 20,
+        "タイプ違い": 28,
+        "条件の言葉なし": 24,
         "安すぎて除外": 0,
         "使えた件数": 21,
         "malls": {
@@ -9464,7 +9466,7 @@
         "単価が不自然": 1,
         "枚数が読めない": 2,
         "条件の言葉なし": 27,
-        "サイズ違い・複数": 8,
+        "サイズ違い・複数": 7,
         "安すぎて除外": 0,
         "使えた件数": 65,
         "malls": {
@@ -9639,9 +9641,9 @@
         "サイズ違い・複数": 19,
         "枚数が読めない": 2,
         "タイプ違い": 1,
-        "条件の言葉なし": 23,
+        "条件の言葉なし": 22,
         "安すぎて除外": 0,
-        "使えた件数": 78,
+        "使えた件数": 77,
         "malls": {
           "Yahoo!": 8,
           "Amazon": 1,
@@ -9809,13 +9811,13 @@
         }
       ],
       "stats": {
-        "fetched": 216,
-        "除外ワード": 52,
-        "サイズ違い・複数": 65,
+        "fetched": 217,
+        "除外ワード": 55,
+        "サイズ違い・複数": 62,
         "単価が不自然": 9,
         "条件の言葉なし": 12,
         "安すぎて除外": 0,
-        "使えた件数": 42,
+        "使えた件数": 43,
         "malls": {
           "Yahoo!": 6,
           "Amazon": 1,
@@ -9984,13 +9986,13 @@
       ],
       "stats": {
         "fetched": 218,
-        "除外ワード": 41,
-        "サイズ違い・複数": 19,
+        "除外ワード": 39,
+        "サイズ違い・複数": 18,
         "タイプ違い": 1,
         "単価が不自然": 6,
-        "条件の言葉なし": 17,
+        "条件の言葉なし": 18,
         "安すぎて除外": 0,
-        "使えた件数": 82,
+        "使えた件数": 83,
         "malls": {
           "Yahoo!": 6,
           "楽天": 4
@@ -10157,15 +10159,15 @@
         }
       ],
       "stats": {
-        "fetched": 220,
-        "単価が不自然": 12,
+        "fetched": 219,
+        "単価が不自然": 13,
         "タイプ違い": 1,
-        "除外ワード": 29,
+        "除外ワード": 28,
         "枚数が読めない": 1,
         "サイズ違い・複数": 7,
         "条件の言葉なし": 19,
         "安すぎて除外": 1,
-        "使えた件数": 82,
+        "使えた件数": 81,
         "malls": {
           "楽天": 1,
           "Amazon": 1,
@@ -10333,15 +10335,15 @@
         }
       ],
       "stats": {
-        "fetched": 218,
-        "タイプ違い": 5,
+        "fetched": 220,
+        "タイプ違い": 4,
         "枚数が読めない": 13,
-        "サイズ違い・複数": 44,
+        "サイズ違い・複数": 42,
         "単価が不自然": 12,
-        "除外ワード": 17,
-        "条件の言葉なし": 13,
+        "除外ワード": 16,
+        "条件の言葉なし": 16,
         "安すぎて除外": 0,
-        "使えた件数": 68,
+        "使えた件数": 70,
         "malls": {
           "Yahoo!": 8,
           "Amazon": 1,
@@ -10481,14 +10483,14 @@
           "mall": "楽天",
           "shop": "actonlineshop",
           "item_name": "【パンツ ビッグサイズ】パンパース オムツ おやすみパンツ (12-17kg) 48枚",
-          "price": 4602,
+          "price": 4336,
           "postage_separate": false,
           "shipping_estimate": 0,
-          "total": 4602,
+          "total": 4336,
           "sheets": 48,
-          "per_sheet": 95.88,
+          "per_sheet": 90.33,
           "point_rate": 1,
-          "per_sheet_after_points": 94.92,
+          "per_sheet_after_points": 89.43,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00uq9u5.soi165d3.g00uq9u5.soi17a17/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Factonlineshop%2Facton2657312023f3%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Factonlineshop%2Fi%2F10054182%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/actonlineshop/cabinet/onesell043/acton2657312023f3_0.jpg?_ex=128x128"
         },
@@ -10596,16 +10598,31 @@
           "mall": "Yahoo!",
           "shop": "hoshi to mori shop",
           "item_name": "【パンツ ビッグより大きいサイズ】パンパース オムツ おやすみパンツ (15-28kg) 120枚 (40枚×3パック) [ケース品]",
-          "price": 9602,
+          "price": 9603,
           "postage_separate": false,
           "shipping_estimate": 0,
-          "total": 9602,
+          "total": 9603,
           "sheets": 120,
-          "per_sheet": 80.02,
+          "per_sheet": 80.03,
           "point_rate": 1,
           "per_sheet_after_points": 79.22,
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhoshitomori%2Fhoshimori2a5072b4e8.html",
           "image": "https://item-shopping.c.yimg.jp/i/g/hoshitomori_hoshimori2a5072b4e8"
+        },
+        {
+          "mall": "楽天",
+          "shop": "actonlineshop",
+          "item_name": "【パンツ ビッグより大きいサイズ】パンパース オムツ おやすみパンツ (15-28kg) 120枚 (40枚×3パック) [ケース品]",
+          "price": 9894,
+          "postage_separate": false,
+          "shipping_estimate": 0,
+          "total": 9894,
+          "sheets": 120,
+          "per_sheet": 82.45,
+          "point_rate": 1,
+          "per_sheet_after_points": 81.63,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00uq9u5.soi165d3.g00uq9u5.soi17a17/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Factonlineshop%2Facton266ce427ab30%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Factonlineshop%2Fi%2F10054206%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/actonlineshop/cabinet/onesell043/acton266ce427ab30_0.jpg?_ex=128x128"
         },
         {
           "mall": "楽天",
@@ -10666,28 +10683,13 @@
           "per_sheet_after_points": 87.94,
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-cost-shop%2Fco80348.html",
           "image": "https://item-shopping.c.yimg.jp/i/g/e-cost-shop_co80348"
-        },
-        {
-          "mall": "楽天",
-          "shop": "生活雑貨 めも",
-          "item_name": "【パンツ ビッグより大きいサイズ】パンパース オムツ おやすみパンツ (15-28kg) 120枚 (40枚×3パック) [ケース品]",
-          "price": 10786,
-          "postage_separate": false,
-          "shipping_estimate": 0,
-          "total": 10786,
-          "sheets": 120,
-          "per_sheet": 89.88,
-          "point_rate": 1,
-          "per_sheet_after_points": 88.98,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tz275.soi16907.g00tz275.soi17891/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fseikatsuzakkamemo%2F20260524210839_117%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fseikatsuzakkamemo%2Fi%2F10012379%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/seikatsuzakkamemo/cabinet/r_1617591069/20260524210839_117_1.jpg?_ex=128x128"
         }
       ],
       "stats": {
-        "fetched": 175,
-        "除外ワード": 51,
+        "fetched": 176,
+        "除外ワード": 52,
         "サイズ違い・複数": 48,
-        "単価が不自然": 23,
+        "単価が不自然": 22,
         "タイプ違い": 2,
         "条件の言葉なし": 18,
         "安すぎて除外": 0,
@@ -10783,21 +10785,6 @@
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/jandcbaby/cabinet/08963812/imgrc0134500171.jpg?_ex=128x128"
         },
         {
-          "mall": "Amazon",
-          "shop": "(適格請求書発行事業者 インボイス対応可能)kamakuraclub",
-          "item_name": "ユニチャーム オヤスミマン 夜用パンツ 女の子 Ｌ（９～１４ｋｇ） ３０枚【４個セット（ケース販売）】",
-          "price": 5893,
-          "postage_separate": true,
-          "shipping_estimate": 800,
-          "total": 6693,
-          "sheets": 120,
-          "per_sheet": 55.77,
-          "point_rate": 1,
-          "per_sheet_after_points": 55.28,
-          "url": "https://www.amazon.co.jp/dp/B00SB6AFFA?tag=omutsu-tanka-22&linkCode=osi&th=1&psc=1",
-          "image": "https://m.media-amazon.com/images/I/41Lj8oxr7LL._SL160_.jpg"
-        },
-        {
           "mall": "Yahoo!",
           "shop": "サンドラッグe-shop",
           "item_name": "ユニチャーム オヤスミマン 夜用パンツ 男の子 L（9〜14kg）  30枚   【4個セット】",
@@ -10845,7 +10832,7 @@
         {
           "mall": "Yahoo!",
           "shop": "ユニ・チャームダイレクトショップ",
-          "item_name": "moony パンツ オヤスミマン ベビー用おねしょパンツ 夜用パンツ 夜用 パンツ 女の子 Lサイズ 超強力吸収 8回吸収 30枚×4 9kg〜14kg ユニ・チャーム公式ショップ",
+          "item_name": "moony パンツ オヤスミマン ベビー用おねしょパンツ 夜用パンツ 夜用 パンツ 男の子 Lサイズ 超強力吸収 8回吸収 30枚×4 9kg〜14kg ユニ・チャーム公式ショップ",
           "price": 6908,
           "postage_separate": false,
           "shipping_estimate": 0,
@@ -10854,23 +10841,38 @@
           "per_sheet": 57.57,
           "point_rate": 1,
           "per_sheet_after_points": 56.99,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Funicharm-yp%2F100419.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/unicharm-yp_100419"
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Funicharm-yp%2F100418.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/unicharm-yp_100418"
+        },
+        {
+          "mall": "楽天",
+          "shop": "ベイシア楽天市場店",
+          "item_name": "ベビー用品 ユニ・チャーム オヤスミマン 男の子 夜用パンツ L30枚×4個パック まとめ買い | オヤスミマン 男の子 Lサイズ 夜用おむつ パンツタイプ 紙おむつ まとめ買い",
+          "price": 7000,
+          "postage_separate": false,
+          "shipping_estimate": 0,
+          "total": 7000,
+          "sheets": 120,
+          "per_sheet": 58.33,
+          "point_rate": 1,
+          "per_sheet_after_points": 57.75,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00s0vm5.soi1619c.g00s0vm5.soi17165/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeisia%2F4903111117611%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbeisia%2Fi%2F10057479%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/beisia/cabinet/05912159/4903111117611_00.jpg?_ex=128x128"
         }
       ],
       "stats": {
-        "fetched": 217,
-        "枚数が読めない": 8,
-        "除外ワード": 4,
-        "サイズ違い・複数": 13,
-        "単価が不自然": 4,
-        "条件の言葉なし": 27,
+        "fetched": 216,
+        "枚数が読めない": 7,
+        "除外ワード": 3,
+        "サイズ違い・複数": 11,
+        "単価が不自然": 5,
+        "条件の言葉なし": 26,
         "安すぎて除外": 0,
-        "使えた件数": 80,
+        "使えた件数": 83,
         "malls": {
-          "楽天": 2,
+          "楽天": 3,
           "Yahoo!": 5,
-          "Amazon": 3
+          "Amazon": 2
         }
       }
     },
@@ -11035,10 +11037,10 @@
       ],
       "stats": {
         "fetched": 218,
-        "除外ワード": 62,
-        "サイズ違い・複数": 88,
+        "除外ワード": 59,
+        "サイズ違い・複数": 90,
         "枚数が読めない": 6,
-        "条件の言葉なし": 17,
+        "条件の言葉なし": 18,
         "安すぎて除外": 0,
         "使えた件数": 22,
         "malls": {
@@ -11100,21 +11102,6 @@
           "per_sheet_after_points": 79.68,
           "url": "https://www.amazon.co.jp/dp/B09ZSMHHG8?tag=omutsu-tanka-22&linkCode=osi&th=1&psc=1",
           "image": "https://m.media-amazon.com/images/I/51wYe2BzFzL._SL160_.jpg"
-        },
-        {
-          "mall": "Amazon",
-          "shop": "HIKARI屋",
-          "item_name": "ユニチャーム オヤスミマン 夜用パンツ 男の子 ビッグサイズ以上（１３～２５ｋｇ） ２２枚【３個セット（ケース販売）】",
-          "price": 4930,
-          "postage_separate": true,
-          "shipping_estimate": 800,
-          "total": 5730,
-          "sheets": 66,
-          "per_sheet": 86.82,
-          "point_rate": 1,
-          "per_sheet_after_points": 86.07,
-          "url": "https://www.amazon.co.jp/dp/B00XTAQGL0?tag=omutsu-tanka-22&linkCode=osi&th=1&psc=1",
-          "image": "https://m.media-amazon.com/images/I/41vQAUv+3ZL._SL160_.jpg"
         },
         {
           "mall": "Amazon",
@@ -11205,6 +11192,21 @@
           "per_sheet_after_points": 100.94,
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fotogizakka%2Fme9095c4f46d.html",
           "image": "https://item-shopping.c.yimg.jp/i/g/otogizakka_me9095c4f46d"
+        },
+        {
+          "mall": "Yahoo!",
+          "shop": "ツルハドラッグ ヤフー店",
+          "item_name": "ユニチャーム オヤスミマン 女の子 ビッグ以上 13−28kg (22枚入) 夜用パンツ ベビー用紙おむつ",
+          "price": 1647,
+          "postage_separate": true,
+          "shipping_estimate": 800,
+          "total": 2447,
+          "sheets": 22,
+          "per_sheet": 111.23,
+          "point_rate": 1,
+          "per_sheet_after_points": 110.48,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsuruha%2F10048484.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/tsuruha_10048484"
         }
       ],
       "stats": {
@@ -11212,13 +11214,13 @@
         "単価が不自然": 9,
         "枚数が読めない": 4,
         "サイズ違い・複数": 20,
-        "除外ワード": 53,
+        "除外ワード": 52,
         "条件の言葉なし": 26,
         "安すぎて除外": 0,
-        "使えた件数": 15,
+        "使えた件数": 14,
         "malls": {
-          "Yahoo!": 6,
-          "Amazon": 3,
+          "Yahoo!": 7,
+          "Amazon": 2,
           "楽天": 1
         }
       }
@@ -11383,15 +11385,15 @@
         }
       ],
       "stats": {
-        "fetched": 118,
+        "fetched": 120,
         "除外ワード": 2,
-        "サイズ違い・複数": 5,
+        "サイズ違い・複数": 6,
         "タイプ違い": 7,
         "単価が不自然": 2,
-        "条件の言葉なし": 24,
+        "条件の言葉なし": 25,
         "枚数が読めない": 4,
         "安すぎて除外": 0,
-        "使えた件数": 52,
+        "使えた件数": 51,
         "malls": {
           "Amazon": 1,
           "Yahoo!": 8,
@@ -11469,21 +11471,6 @@
         },
         {
           "mall": "Yahoo!",
-          "shop": "アイリスプラザ Yahoo!店",
-          "item_name": "おむつ パンツ 紙おむつ 夜用 l 6個セット マミーポコパンツ もれ安心 32枚 Lサイズ ドラえもん オムツ マミーポコ",
-          "price": 7560,
-          "postage_separate": false,
-          "shipping_estimate": 0,
-          "total": 7560,
-          "sheets": 192,
-          "per_sheet": 39.38,
-          "point_rate": 1,
-          "per_sheet_after_points": 38.98,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7291347.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7291347"
-        },
-        {
-          "mall": "Yahoo!",
           "shop": "メガストア Yahoo!店",
           "item_name": "(6個セット)マミーポコ夜用パンツL 32枚   マミーポコ",
           "price": 7560,
@@ -11496,6 +11483,21 @@
           "per_sheet_after_points": 38.98,
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F7291347.html",
           "image": "https://item-shopping.c.yimg.jp/i/g/petkan_7291347"
+        },
+        {
+          "mall": "Yahoo!",
+          "shop": "アイリスプラザ Yahoo!店",
+          "item_name": "おむつ パンツ 紙おむつ 夜用 l 6個セット マミーポコパンツ もれ安心 32枚 Lサイズ ドラえもん オムツ マミーポコ",
+          "price": 7560,
+          "postage_separate": false,
+          "shipping_estimate": 0,
+          "total": 7560,
+          "sheets": 192,
+          "per_sheet": 39.38,
+          "point_rate": 1,
+          "per_sheet_after_points": 38.98,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7291347.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7291347"
         },
         {
           "mall": "Yahoo!",
@@ -11561,13 +11563,13 @@
       "stats": {
         "fetched": 167,
         "除外ワード": 5,
-        "サイズ違い・複数": 4,
-        "単価が不自然": 2,
-        "タイプ違い": 1,
+        "サイズ違い・複数": 5,
+        "単価が不自然": 1,
+        "タイプ違い": 2,
         "枚数が読めない": 1,
-        "条件の言葉なし": 34,
+        "条件の言葉なし": 33,
         "安すぎて除外": 0,
-        "使えた件数": 74,
+        "使えた件数": 72,
         "malls": {
           "Yahoo!": 9,
           "Amazon": 1
@@ -11735,13 +11737,13 @@
       ],
       "stats": {
         "fetched": 219,
-        "除外ワード": 13,
-        "サイズ違い・複数": 106,
+        "除外ワード": 12,
+        "サイズ違い・複数": 107,
         "タイプ違い": 3,
         "枚数が読めない": 2,
-        "条件の言葉なし": 20,
+        "条件の言葉なし": 21,
         "安すぎて除外": 0,
-        "使えた件数": 48,
+        "使えた件数": 47,
         "malls": {
           "Yahoo!": 8,
           "Amazon": 1,
@@ -11909,14 +11911,14 @@
         }
       ],
       "stats": {
-        "fetched": 151,
+        "fetched": 149,
         "除外ワード": 7,
         "単価が不自然": 12,
         "サイズ違い・複数": 4,
         "タイプ違い": 6,
-        "条件の言葉なし": 27,
+        "条件の言葉なし": 26,
         "安すぎて除外": 0,
-        "使えた件数": 65,
+        "使えた件数": 64,
         "malls": {
           "Amazon": 1,
           "Yahoo!": 4,
