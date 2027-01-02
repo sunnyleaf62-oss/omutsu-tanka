@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T11:08+09:00",
+  "updated": "2027-01-02T19:41+09:00",
   "sources": [
     "楽天市場",
     "Yahoo!ショッピング",
@@ -168,18 +168,18 @@
       ],
       "stats": {
         "fetched": 190,
-        "サイズ違い・複数": 50,
+        "サイズ違い・複数": 51,
         "除外ワード": 6,
         "条件の言葉なし": 12,
         "枚数が読めない": 3,
         "安すぎて除外": 0,
-        "使えた件数": 79,
+        "使えた件数": 78,
         "malls": {
           "楽天": 4,
           "Yahoo!": 6
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 00737a30-cb3a-410e-8cb7-622428362eea]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: a370e524-57bd-40ea-8c6c-329dcad33ca9]"
         }
       }
     },
@@ -343,7 +343,7 @@
         }
       ],
       "stats": {
-        "fetched": 154,
+        "fetched": 153,
         "サイズ違い・複数": 10,
         "除外ワード": 8,
         "条件の言葉なし": 45,
@@ -355,7 +355,7 @@
           "Yahoo!": 10
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: bddfe10f-34d2-40eb-b284-b40127eddcc7]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: ec47e628-59a1-47cf-80e3-2fcbcad6a103]"
         }
       }
     },
@@ -526,12 +526,12 @@
         "条件の言葉なし": 33,
         "タイプ違い": 16,
         "安すぎて除外": 0,
-        "使えた件数": 67,
+        "使えた件数": 68,
         "malls": {
           "Yahoo!": 10
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: ad2bb0ca-701d-4a56-afe6-578632bd5fae]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: cf1df68f-685f-4593-bd4b-c9d455dc9ba2]"
         }
       }
     },
@@ -696,20 +696,19 @@
       ],
       "stats": {
         "fetched": 190,
-        "サイズ違い・複数": 29,
-        "除外ワード": 30,
+        "サイズ違い・複数": 28,
+        "除外ワード": 28,
         "条件の言葉なし": 7,
-        "単価が不自然": 1,
-        "枚数が読めない": 10,
+        "枚数が読めない": 11,
         "タイプ違い": 6,
         "安すぎて除外": 0,
-        "使えた件数": 80,
+        "使えた件数": 79,
         "malls": {
           "楽天": 1,
           "Yahoo!": 9
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: cdbe4a3c-a0b1-47a9-ac59-19bc391bc1e1]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 0d8fe004-d330-442b-b0e0-5d1fb36fd39e]"
         }
       }
     },
@@ -874,18 +873,18 @@
       ],
       "stats": {
         "fetched": 190,
-        "サイズ違い・複数": 13,
+        "サイズ違い・複数": 12,
         "タイプ違い": 1,
-        "枚数が読めない": 7,
+        "枚数が読めない": 8,
         "条件の言葉なし": 3,
         "安すぎて除外": 0,
-        "使えた件数": 61,
+        "使えた件数": 60,
         "malls": {
           "Yahoo!": 7,
           "楽天": 3
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 24aa4728-6d7f-4489-b85e-0306ebc22529]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: b0932e9b-8643-41c1-9f87-5a2e23f931d5]"
         }
       }
     },
@@ -1051,19 +1050,18 @@
       "stats": {
         "fetched": 190,
         "サイズ違い・複数": 32,
-        "単価が不自然": 4,
+        "単価が不自然": 5,
         "除外ワード": 6,
         "タイプ違い": 1,
-        "枚数が読めない": 1,
         "条件の言葉なし": 4,
         "安すぎて除外": 0,
-        "使えた件数": 94,
+        "使えた件数": 93,
         "malls": {
           "Yahoo!": 6,
           "楽天": 4
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: c3b15982-7519-46c8-94dc-33b03fe38ef7]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: dac8ae10-2034-4e85-a9c7-8e23ad018363]"
         }
       }
     },
@@ -1228,9 +1226,9 @@
       ],
       "stats": {
         "fetched": 190,
-        "サイズ違い・複数": 106,
+        "サイズ違い・複数": 108,
         "除外ワード": 4,
-        "単価が不自然": 3,
+        "単価が不自然": 2,
         "安すぎて除外": 0,
         "使えた件数": 49,
         "malls": {
@@ -1238,7 +1236,7 @@
           "Yahoo!": 8
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 16cee7e0-40a8-42f3-ac9a-24903b27695a]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: f18bbd46-d6fd-470c-8af6-f3d1f983a84a]"
         }
       }
     },
@@ -1403,10 +1401,10 @@
       ],
       "stats": {
         "fetched": 190,
-        "サイズ違い・複数": 28,
+        "サイズ違い・複数": 29,
         "除外ワード": 2,
-        "単価が不自然": 12,
-        "条件の言葉なし": 9,
+        "単価が不自然": 11,
+        "条件の言葉なし": 8,
         "枚数が読めない": 1,
         "安すぎて除外": 0,
         "使えた件数": 69,
@@ -1415,7 +1413,7 @@
           "楽天": 4
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 5c1e0057-0b74-4135-9f1e-565a4ae5a599]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: e2448b69-b6da-4a4c-beef-c684db017b30]"
         }
       }
     },
@@ -1582,7 +1580,7 @@
         "fetched": 190,
         "サイズ違い・複数": 39,
         "除外ワード": 5,
-        "タイプ違い": 4,
+        "タイプ違い": 5,
         "条件の言葉なし": 4,
         "安すぎて除外": 0,
         "使えた件数": 81,
@@ -1591,7 +1589,7 @@
           "楽天": 4
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 2e38cfb1-86d2-46c9-8901-dcb83d6b08fb]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: d44c6608-4ac8-4c3b-ab6f-da97a5f5f7a8]"
         }
       }
     },
@@ -1758,17 +1756,17 @@
         "fetched": 190,
         "サイズ違い・複数": 12,
         "除外ワード": 2,
-        "条件の言葉なし": 29,
+        "条件の言葉なし": 28,
         "枚数が読めない": 3,
-        "タイプ違い": 1,
+        "タイプ違い": 2,
         "安すぎて除外": 0,
-        "使えた件数": 96,
+        "使えた件数": 95,
         "malls": {
           "Yahoo!": 7,
           "楽天": 3
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: e1f08cf7-5a1d-4226-aaba-43fdb37a04a0]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 937ccf10-e0ac-4f1f-861c-176af8df6e11]"
         }
       }
     },
@@ -1842,21 +1840,6 @@
         },
         {
           "mall": "Yahoo!",
-          "shop": "NetBabyWorld(ネットベビー)",
-          "item_name": "パンパース はじめての肌へのいちばん オムツ テープ Mサイズ 6-11kg ( 56枚×3袋 )/ パンパース 肌へのいちばん",
-          "price": 6890,
-          "postage_separate": false,
-          "shipping_estimate": 0,
-          "total": 6890,
-          "sheets": 168,
-          "per_sheet": 41.01,
-          "point_rate": 1,
-          "per_sheet_after_points": 40.6,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnetbaby%2F4987176341525.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/netbaby_4987176341525"
-        },
-        {
-          "mall": "Yahoo!",
           "shop": "爽快ドラッグ",
           "item_name": "パンパース はじめての肌へのいちばん オムツ テープ Mサイズ 6-11kg ( 56枚×3袋 )/ パンパース 肌へのいちばん",
           "price": 6890,
@@ -1869,6 +1852,21 @@
           "per_sheet_after_points": 40.6,
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4987176341525.html",
           "image": "https://item-shopping.c.yimg.jp/i/g/soukai_4987176341525"
+        },
+        {
+          "mall": "Yahoo!",
+          "shop": "NetBabyWorld(ネットベビー)",
+          "item_name": "パンパース はじめての肌へのいちばん オムツ テープ Mサイズ 6-11kg ( 56枚×3袋 )/ パンパース 肌へのいちばん",
+          "price": 6890,
+          "postage_separate": false,
+          "shipping_estimate": 0,
+          "total": 6890,
+          "sheets": 168,
+          "per_sheet": 41.01,
+          "point_rate": 1,
+          "per_sheet_after_points": 40.6,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnetbaby%2F4987176341525.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/netbaby_4987176341525"
         },
         {
           "mall": "Yahoo!",
@@ -1946,7 +1944,7 @@
           "楽天": 2
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 7bc05ff6-905c-4028-b70b-007814abc4ee]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 24e65a2e-5ce5-47d4-acd6-8f17de835467]"
         }
       }
     },
@@ -2066,7 +2064,7 @@
         {
           "mall": "楽天",
           "shop": "SUGAR TIME",
-          "item_name": "【ワンダフルデー 全品 P5】 【3セット】 パンパース はじめての肌へのいちばん テープ ウルトラジャンボ Lサイズ 48枚 pampers おむつ 紙オムツ 赤ちゃん ギフト 贈り物 吸収性 人気 P&G",
+          "item_name": "【全品 ポイント5倍】 【3セット】 パンパース はじめての肌へのいちばん テープ ウルトラジャンボ Lサイズ 48枚 pampers おむつ 紙オムツ 赤ちゃん ギフト 贈り物 吸収性 人気 P&G",
           "price": 8580,
           "postage_separate": false,
           "shipping_estimate": 0,
@@ -2124,7 +2122,7 @@
           "楽天": 1
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: ad4e4b31-81d6-4890-8f30-019a99878c2a]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 7373ca65-0dd3-46ba-8eb8-d09bb52d005a]"
         }
       }
     },
@@ -2301,7 +2299,7 @@
           "楽天": 1
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 982a38e3-d87a-4342-9d84-00e000ae3916]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 42a526f1-64cd-4dd5-a100-6683a799c27a]"
         }
       }
     },
@@ -2479,7 +2477,7 @@
           "楽天": 1
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 2f4dbe5a-c371-4bdc-81f0-7372e7633027]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: ab9c4202-c852-428d-b507-792bff61c524]"
         }
       }
     },
@@ -2645,8 +2643,8 @@
       "stats": {
         "fetched": 190,
         "除外ワード": 22,
-        "サイズ違い・複数": 33,
-        "単価が不自然": 3,
+        "サイズ違い・複数": 32,
+        "単価が不自然": 5,
         "タイプ違い": 3,
         "枚数が読めない": 3,
         "条件の言葉なし": 10,
@@ -2657,7 +2655,7 @@
           "楽天": 5
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 0e61e0dc-8ef7-4fb2-9cf5-2648c7cf366b]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 54285141-e7e6-4eb4-a38a-1860c6629c1e]"
         }
       }
     },
@@ -2677,7 +2675,7 @@
         "使えた件数": 0,
         "malls": {},
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: b64bd0b4-dee2-46e8-abd3-f46eab66fa0c]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: d24f53ad-f872-47c7-ba9f-977debb72a6d]"
         }
       }
     },
@@ -2843,8 +2841,8 @@
       "stats": {
         "fetched": 190,
         "サイズ違い・複数": 19,
-        "除外ワード": 79,
         "タイプ違い": 3,
+        "除外ワード": 79,
         "枚数が読めない": 4,
         "条件の言葉なし": 10,
         "安すぎて除外": 1,
@@ -2854,7 +2852,7 @@
           "Yahoo!": 5
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: b88eb598-7deb-4e96-9058-bf834ee7641b]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 49c594db-231d-4371-8295-37d5bc160feb]"
         }
       }
     },
@@ -3025,13 +3023,13 @@
         "条件の言葉なし": 67,
         "タイプ違い": 2,
         "安すぎて除外": 0,
-        "使えた件数": 65,
+        "使えた件数": 64,
         "malls": {
           "楽天": 5,
           "Yahoo!": 5
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 7238bcd8-3043-4017-9513-61ea1c1b9490]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 4997d5d4-6922-42c5-9eea-fb72ee65b592]"
         }
       }
     },
@@ -3197,18 +3195,18 @@
       "stats": {
         "fetched": 190,
         "サイズ違い・複数": 6,
-        "除外ワード": 48,
+        "除外ワード": 47,
         "単価が不自然": 1,
         "枚数が読めない": 3,
         "条件の言葉なし": 61,
         "安すぎて除外": 0,
-        "使えた件数": 57,
+        "使えた件数": 58,
         "malls": {
           "Yahoo!": 4,
           "楽天": 6
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: a9a8388c-5317-4705-8b6c-00451bc0dab2]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 22d36794-a0c3-4d7b-9afc-ab2df26e4480]"
         }
       }
     },
@@ -3228,7 +3226,7 @@
         "使えた件数": 0,
         "malls": {},
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 8464e96e-a6a2-4b7d-98ef-d8f8d7fa0662]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 2e783d0c-1a37-4674-be18-ad78e6821a7b]"
         }
       }
     },
@@ -3394,18 +3392,18 @@
       "stats": {
         "fetched": 172,
         "サイズ違い・複数": 25,
-        "除外ワード": 34,
         "枚数が読めない": 1,
+        "除外ワード": 33,
         "タイプ違い": 2,
         "条件の言葉なし": 22,
         "安すぎて除外": 1,
-        "使えた件数": 59,
+        "使えた件数": 60,
         "malls": {
           "Yahoo!": 7,
           "楽天": 3
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: fef9f1ad-71b6-4d11-9a0e-bb05083eeb85]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 1c624229-c6e2-4ef7-aa3c-cf7092831839]"
         }
       }
     },
@@ -3581,7 +3579,7 @@
           "Yahoo!": 6
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: db7f4807-f427-42e8-ac9e-f85d502c380c]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: dfe02a76-5a73-49b2-b263-712d03744421]"
         }
       }
     },
@@ -3746,7 +3744,7 @@
       ],
       "stats": {
         "fetched": 190,
-        "除外ワード": 29,
+        "除外ワード": 30,
         "サイズ違い・複数": 54,
         "単価が不自然": 16,
         "条件の言葉なし": 4,
@@ -3757,7 +3755,7 @@
           "楽天": 3
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: e0a0c7de-247e-427e-aecb-192a3fcc1cd9]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 91bb73ae-b954-47cf-8ae9-e832e27b652a]"
         }
       }
     },
@@ -3861,21 +3859,6 @@
         },
         {
           "mall": "Yahoo!",
-          "shop": "MONAKA-STORE",
-          "item_name": "花王 メリーズパンツビッグより大きいサイズ 24枚",
-          "price": 1884,
-          "postage_separate": false,
-          "shipping_estimate": 0,
-          "total": 1884,
-          "sheets": 24,
-          "per_sheet": 78.5,
-          "point_rate": 1,
-          "per_sheet_after_points": 77.72,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmonaka-store%2Fs-b0df6bxspr-20261102.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/monaka-store_s-b0df6bxspr-20261102"
-        },
-        {
-          "mall": "Yahoo!",
           "shop": "春かぜ千里 日用良品",
           "item_name": "（1ケース販売）「メリーズ　エアスルー　パンツ　ビッグより大きいサイズ　２４枚入り」　3個の詰合せ",
           "price": 5736,
@@ -3918,23 +3901,38 @@
           "per_sheet_after_points": 79.89,
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwellness-web%2F10173542.html",
           "image": "https://item-shopping.c.yimg.jp/i/g/wellness-web_10173542"
+        },
+        {
+          "mall": "Yahoo!",
+          "shop": "ツルハドラッグ ヤフー店",
+          "item_name": "《ケース》　花王 メリーズ エアスルー パンツ ビッグより大きいサイズ 15-28kg (24枚)×3個 男女共用 パンツタイプ ベビー用紙おむつ",
+          "price": 5810,
+          "postage_separate": false,
+          "shipping_estimate": 0,
+          "total": 5810,
+          "sheets": 72,
+          "per_sheet": 80.69,
+          "point_rate": 1,
+          "per_sheet_after_points": 79.89,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsuruha%2F10173542.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/tsuruha_10173542"
         }
       ],
       "stats": {
         "fetched": 142,
-        "サイズ違い・複数": 24,
+        "サイズ違い・複数": 25,
         "単価が不自然": 46,
         "条件の言葉なし": 3,
         "除外ワード": 7,
         "タイプ違い": 1,
         "枚数が読めない": 1,
         "安すぎて除外": 0,
-        "使えた件数": 36,
+        "使えた件数": 35,
         "malls": {
           "Yahoo!": 10
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 6cb5da97-4707-4bc0-9c4d-d36f3809ccad]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: ded053e0-d408-4ec3-b924-b47531e7588a]"
         }
       }
     },
@@ -4104,15 +4102,15 @@
         "サイズ違い・複数": 5,
         "単価が不自然": 2,
         "条件の言葉なし": 6,
-        "枚数が読めない": 2,
+        "枚数が読めない": 1,
         "安すぎて除外": 0,
-        "使えた件数": 93,
+        "使えた件数": 94,
         "malls": {
           "楽天": 5,
           "Yahoo!": 5
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 3eb346b2-c697-490d-8d7e-1517876ea7c8]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 5881dc39-09b1-4e7d-b88f-a5e5503dbcb6]"
         }
       }
     },
@@ -4289,7 +4287,7 @@
           "楽天": 6
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 1b9cd7f2-8d52-4732-abc9-a750d550e8ba]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 0b40bad7-52f7-4952-84c9-b90556c84546]"
         }
       }
     },
@@ -4453,19 +4451,19 @@
         }
       ],
       "stats": {
-        "fetched": 113,
+        "fetched": 114,
         "条件の言葉なし": 34,
         "タイプ違い": 14,
         "枚数が読めない": 1,
         "サイズ違い・複数": 2,
         "安すぎて除外": 0,
-        "使えた件数": 37,
+        "使えた件数": 38,
         "malls": {
           "Yahoo!": 5,
           "楽天": 5
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: abb9d583-a711-4586-83e1-b9250b262509]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 94fca931-7cb4-4dba-83c6-77f0717c9af9]"
         }
       }
     },
@@ -4484,7 +4482,7 @@
         "使えた件数": 0,
         "malls": {},
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: fb1bf882-d1ba-4ba9-bfcc-2af7bf897eb3]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 2024f207-f083-4407-bc6d-160684bc2fe1]"
         }
       }
     },
@@ -4661,7 +4659,7 @@
           "楽天": 1
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: d41c7604-5daa-40ac-b714-9144ec582cd9]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 96ec17cb-0011-45ab-b4cb-9233cc019524]"
         }
       }
     },
@@ -4839,7 +4837,7 @@
           "楽天": 1
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 4fc2d980-2cd0-4c41-af6b-d7da815c101b]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 7bd3c9fc-cea7-458e-ace8-3e0108669582]"
         }
       }
     },
@@ -5015,7 +5013,7 @@
           "Yahoo!": 10
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 50e16665-f4e1-48be-9c9c-4371485bfb03]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: ca5df23f-3f73-4323-b098-d008f3a8758d]"
         }
       }
     },
@@ -5180,19 +5178,19 @@
       ],
       "stats": {
         "fetched": 190,
-        "除外ワード": 22,
+        "除外ワード": 20,
         "タイプ違い": 4,
-        "枚数が読めない": 5,
+        "枚数が読めない": 4,
         "サイズ違い・複数": 1,
         "条件の言葉なし": 1,
         "安すぎて除外": 0,
-        "使えた件数": 72,
+        "使えた件数": 75,
         "malls": {
           "Yahoo!": 5,
           "楽天": 5
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 1a321bfd-c154-427f-a2d4-b2bd8cfcf890]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: b06bf098-a9c5-46ad-984f-370f93b5747a]"
         }
       }
     },
@@ -5359,15 +5357,15 @@
         "fetched": 190,
         "除外ワード": 18,
         "タイプ違い": 3,
-        "条件の言葉なし": 64,
+        "条件の言葉なし": 65,
         "安すぎて除外": 1,
-        "使えた件数": 69,
+        "使えた件数": 68,
         "malls": {
           "Yahoo!": 4,
           "楽天": 6
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: ae2139dd-c5db-4ad9-a8d8-fb91e2956b9f]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 03653926-a054-465f-9005-451f3731518d]"
         }
       }
     },
@@ -5534,17 +5532,17 @@
         "fetched": 190,
         "除外ワード": 24,
         "タイプ違い": 1,
-        "サイズ違い・複数": 27,
+        "サイズ違い・複数": 26,
         "単価が不自然": 1,
         "条件の言葉なし": 65,
         "安すぎて除外": 0,
-        "使えた件数": 52,
+        "使えた件数": 51,
         "malls": {
           "楽天": 9,
           "Yahoo!": 1
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 2c28a480-d22d-4389-a826-f146bf3b8ef1]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 17ee252a-fa84-46f3-bb22-682a2f6a9604]"
         }
       }
     },
@@ -5709,11 +5707,11 @@
       ],
       "stats": {
         "fetched": 182,
-        "除外ワード": 15,
+        "除外ワード": 14,
         "タイプ違い": 1,
         "サイズ違い・複数": 42,
         "単価が不自然": 4,
-        "条件の言葉なし": 79,
+        "条件の言葉なし": 80,
         "安すぎて除外": 1,
         "使えた件数": 24,
         "malls": {
@@ -5721,7 +5719,7 @@
           "楽天": 4
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: f73eacfa-9e34-41e1-a5e5-a83caedeb163]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 5ec31939-d878-44c2-a818-069888dd60af]"
         }
       }
     },
@@ -5894,7 +5892,7 @@
           "楽天": 3
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 16b00918-6cc9-4cc3-8011-14319fbfeb28]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: d4303912-33ef-440d-a430-23dd39d12331]"
         }
       }
     },
@@ -6068,7 +6066,7 @@
           "楽天": 3
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 7bae6bc0-5ea9-4611-b8d8-a493b2ad84ba]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: aa82e6bc-bd8d-42c3-a740-9ac44dd224b7]"
         }
       }
     },
@@ -6243,7 +6241,7 @@
           "Yahoo!": 4
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 3453dac1-d987-49ca-b811-70452b5c49d8]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 0da57129-b58e-4cc1-85f5-c9a24ead317f]"
         }
       }
     },
@@ -6260,7 +6258,7 @@
         "使えた件数": 0,
         "malls": {},
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: bbcdf142-9c04-4ff9-8ec3-68763043b08f]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 13e85b4d-a708-49a2-a33b-cf544439125f]"
         }
       }
     },
@@ -6436,7 +6434,7 @@
           "楽天": 2
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 2a21be13-e55c-4c02-a400-317f5ada4ae4]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 3b4e99b4-8fba-42f4-9de8-03990d5661f0]"
         }
       }
     },
@@ -6611,7 +6609,7 @@
           "楽天": 4
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 3bf8361a-d0ea-41d8-bce2-b4153b76b2e8]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: e8c19b38-d791-4337-a521-499a06b64d0a]"
         }
       }
     },
@@ -6761,7 +6759,7 @@
         {
           "mall": "Yahoo!",
           "shop": "セイムスオンラインYahoo!店",
-          "item_name": "ムーニーマン マシュマロ肌ごこちモレ安心女の子パンツビッグ 38枚×4パック(1ケース)(PP)",
+          "item_name": "ムーニーマン マシュマロ肌ごこちモレ安心男の子パンツビッグ 38枚×4パック(1ケース)(PP)",
           "price": 8316,
           "postage_separate": false,
           "shipping_estimate": 0,
@@ -6770,15 +6768,15 @@
           "per_sheet": 54.71,
           "point_rate": 1,
           "per_sheet_after_points": 54.16,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffujiyaku%2F4903111208098-4.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/fujiyaku_4903111208098-4"
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffujiyaku%2F4903111207671-4.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/fujiyaku_4903111207671-4"
         }
       ],
       "stats": {
         "fetched": 190,
         "除外ワード": 11,
         "サイズ違い・複数": 84,
-        "単価が不自然": 2,
+        "単価が不自然": 1,
         "安すぎて除外": 0,
         "使えた件数": 38,
         "malls": {
@@ -6786,7 +6784,7 @@
           "楽天": 5
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 142e2dd7-3ca6-4930-add2-a8982e5b23e9]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: ecd089a2-a819-44e6-852c-65b9448c2184]"
         }
       }
     },
@@ -6962,7 +6960,7 @@
           "Yahoo!": 7
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 6ef634ec-baf0-449c-bd32-adff1bd1b9a9]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 1bab73ed-0807-4456-8827-e3c97b5cb903]"
         }
       }
     },
@@ -7083,20 +7081,20 @@
           "mall": "楽天",
           "shop": "シオカゼ商店",
           "item_name": "【テープ 新生児】 グーンプラス 敏感肌にやわらかタッチ おむつ (~5kg) 64枚 (ディズニーデザイン)",
-          "price": 2750,
+          "price": 2770,
           "postage_separate": true,
           "shipping_estimate": 800,
-          "total": 3550,
+          "total": 3570,
           "sheets": 64,
-          "per_sheet": 55.47,
+          "per_sheet": 55.78,
           "point_rate": 1,
-          "per_sheet_after_points": 55.04,
+          "per_sheet_after_points": 55.35,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00unb15.soi1650e.g00unb15.soi17127/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fomichi-store%2Fsh0dk3mmt1l%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fomichi-store%2Fi%2F11181075%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/omichi-store/cabinet/rakutoolpic/systempic265/b0dk3mmt1l-00.jpg?_ex=128x128"
         }
       ],
       "stats": {
-        "fetched": 25,
+        "fetched": 24,
         "サイズ違い・複数": 5,
         "除外ワード": 3,
         "条件の言葉なし": 8,
@@ -7107,7 +7105,7 @@
           "Yahoo!": 1
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 276b2eb8-5705-479d-b2ed-04b6789418aa]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: f265ea83-4f04-44a3-93ba-efa2311ade38]"
         }
       }
     },
@@ -7223,7 +7221,7 @@
           "Yahoo!": 1
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 9255f484-1ed6-43d9-9042-7814e0df2ce3]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: ce5bfcb3-2499-40e8-b023-2a2da42ef6c8]"
         }
       }
     },
@@ -7238,7 +7236,7 @@
         {
           "mall": "楽天",
           "shop": "SUGAR TIME",
-          "item_name": "【ワンダフルデー 全品 P5】 【4セット】 グーンプラス 敏感肌設計 テープ Mサイズ 56枚入り グーン グーンプラス おむつ テープ 紙オムツ むれない もれない 保湿 吸収性 エリエール GOO.N 人気 おすすめ",
+          "item_name": "【全品 ポイント5倍】 【4セット】 グーンプラス 敏感肌設計 テープ Mサイズ 56枚入り グーン グーンプラス おむつ テープ 紙オムツ むれない もれない 保湿 吸収性 エリエール GOO.N 人気 おすすめ",
           "price": 8980,
           "postage_separate": false,
           "shipping_estimate": 0,
@@ -7369,7 +7367,7 @@
           "Yahoo!": 3
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 9d67eb2c-927c-462e-94ec-3d9d823140ef]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 8482b749-3106-4907-828b-0dc412e7062b]"
         }
       }
     },
@@ -7483,7 +7481,7 @@
           "楽天": 4
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 37791dcc-1f58-487c-8935-50bb997577df]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 7ce50104-9f15-43a9-b32c-4571b83c0626]"
         }
       }
     },
@@ -7603,7 +7601,7 @@
         {
           "mall": "楽天",
           "shop": "SUGAR TIME",
-          "item_name": "【ワンダフルデー 全品 P5】 グーンプラス 肌快適設計 パンツ Mサイズ 58枚入り グーン グーンプラス おむつ パンツ 紙オムツ むれない もれない 吸収性 保湿 エリエール GOO.N 人気 おすすめ",
+          "item_name": "【全品 ポイント5倍】 グーンプラス 肌快適設計 パンツ Mサイズ 58枚入り グーン グーンプラス おむつ パンツ 紙オムツ むれない もれない 吸収性 保湿 エリエール GOO.N 人気 おすすめ",
           "price": 2530,
           "postage_separate": false,
           "shipping_estimate": 0,
@@ -7659,7 +7657,7 @@
           "楽天": 4
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: ecb8d817-196a-486a-9212-778672d5a758]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 1adc872f-5c99-4044-b8ea-9dc9bb41e1b2]"
         }
       }
     },
@@ -7835,7 +7833,7 @@
           "楽天": 5
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 88854bfc-b6d9-4195-b7a0-381bd9fa436f]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 6fc28fd4-e205-4b7b-8192-476731f706d1]"
         }
       }
     },
@@ -7850,7 +7848,7 @@
         {
           "mall": "楽天",
           "shop": "SUGAR TIME",
-          "item_name": "【ワンダフルデー 全品 P5】 【在庫処分】 【3個セット】 グーンプラス 肌快適設計 パンツ BIGサイズ 38枚入り グーン グーンプラス おむつ 紙オムツ むれない もれない 吸収性 保湿 エリエール GOO.N 人気 おすすめ",
+          "item_name": "【全品 ポイント5倍】 【在庫処分】 【3個セット】 グーンプラス 肌快適設計 パンツ BIGサイズ 38枚入り グーン グーンプラス おむつ 紙オムツ むれない もれない 吸収性 保湿 エリエール GOO.N 人気 おすすめ",
           "price": 5640,
           "postage_separate": false,
           "shipping_estimate": 0,
@@ -8011,7 +8009,7 @@
           "Yahoo!": 1
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 64df5067-7031-4fff-b6d4-ae1120020053]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: fed9463d-328f-46c4-b396-f98b4762889b]"
         }
       }
     },
@@ -8063,7 +8061,7 @@
           "Yahoo!": 2
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 034bf505-849a-47bb-98b0-02e293761def]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 9be5e9df-d949-4779-8ebf-2557c93db489]"
         }
       }
     },
@@ -8229,7 +8227,7 @@
       "stats": {
         "fetched": 190,
         "サイズ違い・複数": 8,
-        "単価が不自然": 29,
+        "単価が不自然": 30,
         "条件の言葉なし": 1,
         "安すぎて除外": 0,
         "使えた件数": 77,
@@ -8238,7 +8236,7 @@
           "Yahoo!": 8
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 9214cf99-a7cd-46d6-8360-6e8512cc742b]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 8f384a53-60b3-4b96-8b72-75bdea444a30]"
         }
       }
     },
@@ -8403,17 +8401,17 @@
       ],
       "stats": {
         "fetched": 190,
-        "サイズ違い・複数": 9,
+        "サイズ違い・複数": 8,
         "除外ワード": 2,
         "枚数が読めない": 9,
         "安すぎて除外": 0,
-        "使えた件数": 86,
+        "使えた件数": 87,
         "malls": {
           "Yahoo!": 6,
           "楽天": 4
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 1b6b7c7e-74d4-4256-8b45-b134b23e8c07]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 70997486-0206-40df-b3c4-5f04edb39872]"
         }
       }
     },
@@ -8589,7 +8587,7 @@
           "楽天": 4
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: eff72393-460c-4deb-b289-412cc441ac3e]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: aae39e94-8ec4-4139-8897-e00db1d19ae6]"
         }
       }
     },
@@ -8766,7 +8764,7 @@
           "楽天": 4
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: d414d227-fbdf-4ce4-8d25-e94bffd0f88a]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 7449c1a9-41b6-4e54-ab47-5131ff680a6d]"
         }
       }
     },
@@ -8931,20 +8929,20 @@
       ],
       "stats": {
         "fetched": 145,
-        "サイズ違い・複数": 27,
+        "サイズ違い・複数": 28,
         "除外ワード": 5,
         "枚数が読めない": 2,
         "単価が不自然": 18,
         "タイプ違い": 18,
         "条件の言葉なし": 2,
         "安すぎて除外": 1,
-        "使えた件数": 32,
+        "使えた件数": 31,
         "malls": {
           "Yahoo!": 6,
           "楽天": 4
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 76efc52f-82e3-499f-b8cd-c66c68d7212c]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 5bdb6809-47ac-4c21-bfbe-4b9ccc6b50f5]"
         }
       }
     },
@@ -9121,7 +9119,7 @@
           "Yahoo!": 7
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 0c56b225-a24e-4d70-acb9-aa3c40524786]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: c781383d-e518-4972-8804-198b317b298c]"
         }
       }
     },
@@ -9297,7 +9295,7 @@
           "Yahoo!": 7
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 5021e4f7-d3b0-403f-8510-2dd9102c4225]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 6e942a25-afc3-49b1-935e-45d49ec97c6a]"
         }
       }
     },
@@ -9462,11 +9460,11 @@
       ],
       "stats": {
         "fetched": 153,
-        "除外ワード": 18,
+        "除外ワード": 17,
         "単価が不自然": 1,
         "枚数が読めない": 2,
         "条件の言葉なし": 11,
-        "サイズ違い・複数": 3,
+        "サイズ違い・複数": 4,
         "安すぎて除外": 0,
         "使えた件数": 62,
         "malls": {
@@ -9474,7 +9472,7 @@
           "楽天": 2
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 8eb86ac6-8689-4b96-a665-b15c7e3647a0]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 42a68240-8a8d-41f0-83e9-02ead5d7347f]"
         }
       }
     },
@@ -9643,7 +9641,7 @@
         "サイズ違い・複数": 15,
         "枚数が読めない": 2,
         "タイプ違い": 1,
-        "条件の言葉なし": 10,
+        "条件の言葉なし": 9,
         "安すぎて除外": 0,
         "使えた件数": 76,
         "malls": {
@@ -9651,7 +9649,7 @@
           "楽天": 1
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: c514e296-ee7c-490b-a228-9edee941680a]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: e770d085-2630-4ae8-bb43-3f793ee4d01b]"
         }
       }
     },
@@ -9816,8 +9814,8 @@
       ],
       "stats": {
         "fetched": 190,
-        "除外ワード": 48,
-        "サイズ違い・複数": 57,
+        "除外ワード": 49,
+        "サイズ違い・複数": 56,
         "単価が不自然": 9,
         "条件の言葉なし": 4,
         "安すぎて除外": 0,
@@ -9827,7 +9825,7 @@
           "楽天": 4
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 12bbff73-c97f-4e90-8597-3cbcb05a3355]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 730497f4-89a8-497c-a087-99eef15f9a4b]"
         }
       }
     },
@@ -9992,11 +9990,11 @@
       ],
       "stats": {
         "fetched": 190,
-        "除外ワード": 45,
+        "除外ワード": 47,
         "サイズ違い・複数": 7,
         "タイプ違い": 1,
         "単価が不自然": 2,
-        "条件の言葉なし": 6,
+        "条件の言葉なし": 5,
         "安すぎて除外": 0,
         "使えた件数": 80,
         "malls": {
@@ -10004,7 +10002,7 @@
           "楽天": 4
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 43b4edf7-0c94-4315-a46c-7d76260ae93c]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 395551fa-e41c-47d8-9324-926e35da8c57]"
         }
       }
     },
@@ -10169,20 +10167,20 @@
       ],
       "stats": {
         "fetched": 190,
-        "単価が不自然": 11,
+        "単価が不自然": 10,
         "タイプ違い": 1,
         "除外ワード": 29,
         "枚数が読めない": 1,
         "条件の言葉なし": 3,
         "サイズ違い・複数": 2,
         "安すぎて除外": 0,
-        "使えた件数": 80,
+        "使えた件数": 79,
         "malls": {
           "楽天": 1,
           "Yahoo!": 9
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 966ff154-a3af-42e2-a6c8-5da2176991d4]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 06ff7ab3-efb7-41f1-8e1f-e24c9f5821de]"
         }
       }
     },
@@ -10347,11 +10345,11 @@
       ],
       "stats": {
         "fetched": 190,
-        "タイプ違い": 2,
+        "タイプ違い": 3,
         "枚数が読めない": 18,
-        "サイズ違い・複数": 35,
+        "サイズ違い・複数": 36,
         "単価が不自然": 11,
-        "除外ワード": 14,
+        "除外ワード": 13,
         "条件の言葉なし": 1,
         "安すぎて除外": 0,
         "使えた件数": 68,
@@ -10360,7 +10358,7 @@
           "楽天": 1
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: c6f802b8-630b-4547-a52c-305af012e230]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: a9173878-ee35-4399-9168-f1864945ca1a]"
         }
       }
     },
@@ -10509,24 +10507,24 @@
         },
         {
           "mall": "Yahoo!",
-          "shop": "Wonder-SHOP",
-          "item_name": "パンツ ビッグサイズ パンパース オムツ 夜用 おやすみパンツ  12~17kg  26枚",
-          "price": 2457,
-          "postage_separate": false,
-          "shipping_estimate": 0,
-          "total": 2457,
-          "sheets": 26,
-          "per_sheet": 94.5,
+          "shop": "PCボンバー Yahoo!店",
+          "item_name": "パンパース おやすみパンツ ウルトラジャンボ ビッグ 48枚",
+          "price": 3770,
+          "postage_separate": true,
+          "shipping_estimate": 800,
+          "total": 4570,
+          "sheets": 48,
+          "per_sheet": 95.21,
           "point_rate": 1,
-          "per_sheet_after_points": 93.55,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftecy%2F20250120-48272.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/tecy_20250120-48272"
+          "per_sheet_after_points": 94.42,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpcbomber%2F251865002988600.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/pcbomber_251865002988600"
         }
       ],
       "stats": {
         "fetched": 190,
-        "除外ワード": 57,
-        "サイズ違い・複数": 99,
+        "除外ワード": 56,
+        "サイズ違い・複数": 100,
         "タイプ違い": 1,
         "単価が不自然": 5,
         "安すぎて除外": 0,
@@ -10536,7 +10534,7 @@
           "Yahoo!": 5
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 90a7c957-8bd1-49f2-8528-742469b9f48a]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 85af6282-493b-49cf-aa5e-d03722984e0a]"
         }
       }
     },
@@ -10567,14 +10565,14 @@
           "mall": "Yahoo!",
           "shop": "hoshi to mori shop",
           "item_name": "【パンツ ビッグより大きいサイズ】パンパース オムツ おやすみパンツ (15-28kg) 120枚 (40枚×3パック) [ケース品]",
-          "price": 9798,
+          "price": 9801,
           "postage_separate": false,
           "shipping_estimate": 0,
-          "total": 9798,
+          "total": 9801,
           "sheets": 120,
-          "per_sheet": 81.65,
+          "per_sheet": 81.67,
           "point_rate": 1,
-          "per_sheet_after_points": 80.83,
+          "per_sheet_after_points": 80.86,
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhoshitomori%2Fhoshimori2a5072b4e8.html",
           "image": "https://item-shopping.c.yimg.jp/i/g/hoshitomori_hoshimori2a5072b4e8"
         },
@@ -10612,14 +10610,14 @@
           "mall": "楽天",
           "shop": "Ciel de neige",
           "item_name": "【パンツ ビッグより大きいサイズ】パンパース オムツ おやすみパンツ (15-28kg) 120枚 (40枚×3パック) [ケース品]",
-          "price": 10372,
+          "price": 10522,
           "postage_separate": false,
           "shipping_estimate": 0,
-          "total": 10372,
+          "total": 10522,
           "sheets": 120,
-          "per_sheet": 86.43,
+          "per_sheet": 87.68,
           "point_rate": 1,
-          "per_sheet_after_points": 85.57,
+          "per_sheet_after_points": 86.81,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00uoo15.soi16c1d.g00uoo15.soi171c0/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcieldeneige%2Fcla347dc04fd%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcieldeneige%2Fi%2F10052522%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/cieldeneige/cabinet/onesell059/cla347dc04fd_0.jpg?_ex=128x128"
         },
@@ -10712,7 +10710,7 @@
           "Yahoo!": 4
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: e6c5660f-0a35-4f69-839d-31f6ad33ee4c]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: aa129b5f-7085-4292-a886-68eaa64435b8]"
         }
       }
     },
@@ -10802,7 +10800,7 @@
         {
           "mall": "楽天",
           "shop": "母の愛ショップ",
-          "item_name": "【4パック】ムーニー オヤスミマン 女の子 Lサイズ 夜用オムツ 30枚×4袋",
+          "item_name": "【4パック】 ムーニー オヤスミマン 男の子 Lサイズ 夜用オムツ 30枚×4袋",
           "price": 6670,
           "postage_separate": false,
           "shipping_estimate": 0,
@@ -10811,8 +10809,8 @@
           "per_sheet": 55.58,
           "point_rate": 1,
           "per_sheet_after_points": 55.03,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00uohh5.soi16761.g00uohh5.soi17f38/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmotherlyloveshop%2Fmoony-pl30nv-4%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmotherlyloveshop%2Fi%2F10000092%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/motherlyloveshop/cabinet/11898705/imgrc0108358419.jpg?_ex=128x128"
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00uohh5.soi16761.g00uohh5.soi17f38/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmotherlyloveshop%2Fmoony-pl30nan-4%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmotherlyloveshop%2Fi%2F10000088%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/motherlyloveshop/cabinet/11898705/imgrc0108358071.jpg?_ex=128x128"
         },
         {
           "mall": "Yahoo!",
@@ -10847,7 +10845,7 @@
         {
           "mall": "楽天",
           "shop": "ベイシア楽天市場店",
-          "item_name": "ベビー用品 ユニ・チャーム オヤスミマン 女の子 夜用パンツL30枚×4個個パック まとめ買い | オヤスミマン 女の子 Lサイズ 夜用おむつ パンツタイプ 紙おむつ まとめ買い",
+          "item_name": "ベビー用品 ユニ・チャーム オヤスミマン 男の子 夜用パンツ L30枚×4個パック まとめ買い | オヤスミマン 男の子 Lサイズ 夜用おむつ パンツタイプ 紙おむつ まとめ買い",
           "price": 7000,
           "postage_separate": false,
           "shipping_estimate": 0,
@@ -10856,8 +10854,8 @@
           "per_sheet": 58.33,
           "point_rate": 1,
           "per_sheet_after_points": 57.75,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00s0vm5.soi1619c.g00s0vm5.soi17165/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeisia%2F4903111117772%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbeisia%2Fi%2F10057478%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/beisia/cabinet/05912159/4903111117772_00.jpg?_ex=128x128"
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00s0vm5.soi1619c.g00s0vm5.soi17165/_RTLink150941?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeisia%2F4903111117611%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbeisia%2Fi%2F10057479%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/beisia/cabinet/05912159/4903111117611_00.jpg?_ex=128x128"
         },
         {
           "mall": "Yahoo!",
@@ -10879,17 +10877,17 @@
         "fetched": 190,
         "枚数が読めない": 8,
         "除外ワード": 3,
-        "サイズ違い・複数": 9,
+        "サイズ違い・複数": 10,
         "単価が不自然": 4,
         "条件の言葉なし": 14,
         "安すぎて除外": 0,
-        "使えた件数": 79,
+        "使えた件数": 80,
         "malls": {
           "楽天": 4,
           "Yahoo!": 6
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 275f96b8-8d77-46e7-b974-0a44b98e76c0]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: ce25c50f-58d1-4640-9aba-beb644167b83]"
         }
       }
     },
@@ -11056,16 +11054,16 @@
         "fetched": 190,
         "除外ワード": 59,
         "枚数が読めない": 6,
-        "サイズ違い・複数": 81,
+        "サイズ違い・複数": 82,
         "条件の言葉なし": 2,
         "安すぎて除外": 0,
-        "使えた件数": 20,
+        "使えた件数": 19,
         "malls": {
           "Yahoo!": 8,
           "楽天": 2
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: d8e25afa-290b-4a4e-ad08-b36a165476a5]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 18ddbe5b-5d55-4a8f-982c-05de7f4fd510]"
         }
       }
     },
@@ -11077,6 +11075,21 @@
       "type": "パンツ",
       "size": "ビッグより大きい",
       "offers": [
+        {
+          "mall": "Yahoo!",
+          "shop": "子供服専門ビファイブ BeFive",
+          "item_name": "訳あり オヤスミマン BIG以上サイズ 13kg〜28kg 女の子 72枚入（24枚×3P）パンツタイプ 紙 おむつ オムツ お得 格安 爆買 セール【北海道/沖縄/離島発送不可】",
+          "price": 4780,
+          "postage_separate": false,
+          "shipping_estimate": 0,
+          "total": 4780,
+          "sheets": 72,
+          "per_sheet": 66.39,
+          "point_rate": 1,
+          "per_sheet_after_points": 65.72,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbefive%2F4903111944293.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/befive_4903111944293"
+        },
         {
           "mall": "Yahoo!",
           "shop": "サンドラッグe-shop",
@@ -11169,21 +11182,6 @@
         },
         {
           "mall": "Yahoo!",
-          "shop": "ホームライフ ヤフー店",
-          "item_name": "(あわせ買い1999円以上で送料お得)ユニ・チャーム ムーニー オヤスミマン 女の子用 ビッグサイズ以上 22枚",
-          "price": 2157,
-          "postage_separate": false,
-          "shipping_estimate": 0,
-          "total": 2157,
-          "sheets": 22,
-          "per_sheet": 98.05,
-          "point_rate": 1,
-          "per_sheet_after_points": 97.06,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhome-life%2F101-40188.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/home-life_101-40188"
-        },
-        {
-          "mall": "Yahoo!",
           "shop": "アットツリーヤフー店",
           "item_name": "ユニ・チャーム ムーニー オヤスミマン 女の子用 ビッグサイズ以上 22枚",
           "price": 2224,
@@ -11233,7 +11231,7 @@
         "単価が不自然": 9,
         "枚数が読めない": 4,
         "サイズ違い・複数": 18,
-        "除外ワード": 47,
+        "除外ワード": 46,
         "条件の言葉なし": 8,
         "安すぎて除外": 0,
         "使えた件数": 14,
@@ -11242,7 +11240,7 @@
           "楽天": 1
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: cfc2a2ee-390b-4ab8-9307-437852d09143]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 57d9fb1d-5b4c-4976-a188-1e79eb1b975e]"
         }
       }
     },
@@ -11420,7 +11418,7 @@
           "楽天": 1
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 80bfb534-09b6-45ea-b12d-4a813706b8e7]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 01ae63ac-0812-4288-b7f6-bd623e96dd4c]"
         }
       }
     },
@@ -11597,7 +11595,7 @@
           "楽天": 1
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 9271eee2-c5b4-44bf-bd9f-df0d596339d5]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 2cf7bec0-ae4f-4489-b9eb-4c597321efb5]"
         }
       }
     },
@@ -11638,21 +11636,6 @@
           "per_sheet_after_points": 44.02,
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4903111215782x4.html",
           "image": "https://item-shopping.c.yimg.jp/i/g/sundrugec_4903111215782x4"
-        },
-        {
-          "mall": "Yahoo!",
-          "shop": "アイリスプラザ Yahoo!店",
-          "item_name": "おむつ パンツ 紙おむつ 夜用 ビッグ 9個セット マミーポコパンツ もれ安心 28枚 ビッグサイズ ドラえもん オムツ マミーポコ",
-          "price": 11280,
-          "postage_separate": false,
-          "shipping_estimate": 0,
-          "total": 11280,
-          "sheets": 252,
-          "per_sheet": 44.76,
-          "point_rate": 1,
-          "per_sheet_after_points": 44.31,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7291352.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7291352"
         },
         {
           "mall": "Yahoo!",
@@ -11698,6 +11681,21 @@
           "per_sheet_after_points": 48.86,
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkomeri%2F4903111215782.html",
           "image": "https://item-shopping.c.yimg.jp/i/g/komeri_4903111215782"
+        },
+        {
+          "mall": "Yahoo!",
+          "shop": "アイリスプラザ Yahoo!店",
+          "item_name": "おむつ パンツ 紙おむつ 夜用 ビッグ 6個セット マミーポコパンツ もれ安心 28枚 ビッグサイズ ドラえもん オムツ マミーポコ",
+          "price": 8310,
+          "postage_separate": false,
+          "shipping_estimate": 0,
+          "total": 8310,
+          "sheets": 168,
+          "per_sheet": 49.46,
+          "point_rate": 1,
+          "per_sheet_after_points": 48.97,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7291351.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7291351"
         },
         {
           "mall": "楽天",
@@ -11762,8 +11760,8 @@
       ],
       "stats": {
         "fetched": 190,
-        "除外ワード": 11,
-        "サイズ違い・複数": 102,
+        "除外ワード": 10,
+        "サイズ違い・複数": 104,
         "タイプ違い": 2,
         "枚数が読めない": 2,
         "安すぎて除外": 1,
@@ -11773,7 +11771,7 @@
           "楽天": 2
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: aa84c850-3297-4761-b113-9bd034e69c92]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: b0371122-20a3-4c20-9042-c9f8f0785406]"
         }
       }
     },
@@ -11922,35 +11920,35 @@
         },
         {
           "mall": "Yahoo!",
-          "shop": "3rose-store",
-          "item_name": "【夜用 パンツ ビッグより大きいサイズ】 MamyPoko マミーポコ 夜用パンツ ドラえもん オムツ(13~28kg) 22枚",
-          "price": 1470,
+          "shop": "TKネットショップ",
+          "item_name": "【夜用パンツ ビッグより大きいサイズ】マミーポコ 夜用パンツ ドラえもん オムツ 13~28kg 66枚(22枚×3) [ケース品]",
+          "price": 4400,
           "postage_separate": false,
           "shipping_estimate": 0,
-          "total": 1470,
-          "sheets": 22,
-          "per_sheet": 66.82,
+          "total": 4400,
+          "sheets": 66,
+          "per_sheet": 66.67,
           "point_rate": 1,
-          "per_sheet_after_points": 66.15,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsakura3rdstore%2Fyahoo20250914-b0bsqwdcw8.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/sakura3rdstore_yahoo20250914-b0bsqwdcw8"
+          "per_sheet_after_points": 66.0,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftata-netshop%2Fb0bc16wc5b.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/tata-netshop_b0bc16wc5b"
         }
       ],
       "stats": {
-        "fetched": 128,
+        "fetched": 129,
         "除外ワード": 11,
         "単価が不自然": 12,
         "サイズ違い・複数": 1,
         "タイプ違い": 7,
         "条件の言葉なし": 2,
         "安すぎて除外": 0,
-        "使えた件数": 66,
+        "使えた件数": 67,
         "malls": {
           "Yahoo!": 5,
           "楽天": 5
         },
         "errors": {
-          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 25950e14-fed6-4e66-9d06-e281f6f6e1c9]"
+          "Amazon": "Access denied for the requested operation - AssociateNotEligible; Your account does not currently meet the eligibility requirements. [request id: 25b8de67-8130-4287-8ade-e1502f448aa5]"
         }
       }
     }
